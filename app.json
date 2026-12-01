@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "WordCraft",
+    "slug": "wordcraft-vocabulary",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/icon.png",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.wordcraft.vocabulary"
+    },
+    "android": {
+      "package": "com.wordcraft.vocabulary",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#6750D9"
+      },
+      "softwareKeyboardLayoutMode": "resize"
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-secure-store"
+    ]
+  }
+}
