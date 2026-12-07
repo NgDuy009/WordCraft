@@ -34,3 +34,16 @@ export const currentUid=()=>session?.uid;
 function validEmail(email){const value=String(email||'').trim().toLowerCase();if(!/^\S+@\S+\.\S+$/.test(value))throw Error('Vui lòng nhập email hợp lệ.');return value;}
 export async function verifySignup(email,otp){email=validEmail(email);const token=String(otp||'').trim();if(!/^\d{6,8}$/.test(token))throw Error('Nhập đủ mã xác nhận trong email.');try{const response=await request('/auth/v1/verify',{method:'POST',body:{email,token,type:'email'}});if(!response?.access_token||!response?.user?.id)throw Error('Chưa thể xác nhận email.');return true;}catch(e){if(e.code==='network'||e.code==='config')throw e;if(e.status===429)throw Error('Bạn đã thử quá nhiều lần. Vui lòng thử lại sau.');if(e.status>=500)throw Error('Dịch vụ tài khoản đang bận. Vui lòng thử lại.');throw Error('Mã không hợp lệ hoặc đã hết hạn. Hãy kiểm tra email hoặc gửi lại mã.');}}
 export async function resendSignup(email){email=validEmail(email);try{await request('/auth/v1/resend',{method:'POST',body:{email,type:'signup'}});}catch(e){if(e.code==='network'||e.code==='config')throw e;if(e.status===429||e.code==='over_email_send_rate_limit')throw Error('Bạn đã gửi quá nhiều yêu cầu. Vui lòng thử lại sau.');if(e.code==='email_address_not_authorized')throw Error('Dịch vụ email chưa hỗ trợ địa chỉ này. Vui lòng liên hệ người quản lý WordCraft.');throw Error('Chưa thể gửi lại mã. Kiểm tra email và thử lại.');}}
+
+// Verify the old password against Auth without modifying the local learning identity.
+// A fresh Auth session satisfies recent-login requirements; no passwords are stored.
+export async function changePassword(uid,email,current,next){
+ if(!current||typeof next!=='string'||[...next].length<8||next.length>128||!next.trim()||current===next)throw Error('Kiểm tra mật khẩu hiện tại và mật khẩu mới (ít nhất 8 ký tự, phải khác mật khẩu cũ).');
+ if(session?.uid!==uid)throw Error('Vui lòng đăng nhập lại.');
+ const login=password=>request('/auth/v1/token?grant_type=password',{method:'POST',body:{email,password}});
+ let verified;try{verified=await login(current);}catch(e){if(e.code==='network'||e.code==='config')throw e;if(e.status===429)throw Error('Thử quá nhiều lần. Vui lòng thử lại sau.');if(e.status>=500)throw Error('Dịch vụ tài khoản đang bận.');throw Error('Mật khẩu hiện tại không đúng hoặc tài khoản cần xác thực lại.');}
+ if(verified?.user?.id!==uid||!verified.access_token||session?.uid!==uid)throw Error('Tài khoản đã thay đổi. Vui lòng mở lại cài đặt.');
+ try{await request('/auth/v1/user',{method:'PUT',token:verified.access_token,body:{password:next,current_password:current}});}catch(e){if(e.code==='network')throw Error('Mất kết nối khi đổi mật khẩu. Chưa xác nhận được kết quả; hãy kiểm tra bằng cách đăng nhập lại.');if(e.code==='weak_password')throw Error('Mật khẩu mới chưa đạt yêu cầu bảo mật của máy chủ.');if(e.status===429)throw Error('Thử quá nhiều lần. Vui lòng thử lại sau.');throw Error('Chưa đổi được mật khẩu. Kiểm tra yêu cầu bảo mật và thử lại.');}
+ // Supabase may revoke old sessions after password changes. Obtain a new session.
+ try{const fresh=await login(next);if(session?.uid!==uid||fresh?.user?.id!==uid)throw Error('session changed');await saveSession(fresh);return {reauth:false};}catch{return {reauth:true};}
+}

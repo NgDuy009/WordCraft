@@ -20,7 +20,15 @@
     },
     "plugins": [
       "expo-sqlite",
-      "expo-secure-store"
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "WordCraft cần ảnh bạn chọn để làm ảnh đại diện.",
+          "cameraPermission": "WordCraft cần camera để bạn chụp ảnh đại diện.",
+          "microphonePermission": false
+        }
+      ]
     ]
   }
 }

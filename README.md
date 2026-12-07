@@ -15,6 +15,8 @@
 
 WordCraft là ứng dụng học từ vựng tiếng Anh theo phương pháp lặp lại ngắt quãng (Spaced Repetition), kết hợp flashcard, bài tập tương tác và lộ trình học theo sở thích. Ứng dụng sử dụng SQLite để lưu dữ liệu trên thiết bị, Zustand để quản lý trạng thái và Supabase để xác thực tài khoản, đồng bộ tiến trình giữa các thiết bị.
 
+Phiên bản **WordCraft 6.1** bổ sung cài đặt tài khoản (đổi tên hiển thị, ảnh đại diện và mật khẩu), giữ các cải tiến phát âm, hiệu ứng, thống kê và hành trình của 6.0. Không thay đổi định danh ứng dụng, ID từ vựng hoặc cấu trúc dữ liệu học hiện có.
+
 | Kho từ vựng mặc định | Chủ đề mặc định | Dạng bài tập |
 | :---: | :---: | :---: |
 | **3.524 mục từ** | **18 chủ đề** | **7 dạng** |
@@ -23,7 +25,7 @@ WordCraft là ứng dụng học từ vựng tiếng Anh theo phương pháp l�
 
 | Phân hệ | Chức năng |
 | --- | --- |
-| Tài khoản | Đăng ký, đăng nhập, đăng xuất bằng email và mật khẩu; xác nhận OTP nếu máy chủ yêu cầu; gửi lại mã; khôi phục phiên đăng nhập. |
+| Tài khoản | Đăng ký, đăng nhập, đăng xuất bằng email và mật khẩu; xác nhận OTP nếu máy chủ yêu cầu; gửi lại mã; khôi phục phiên đăng nhập; đổi tên, chọn/chụp ảnh đại diện hoặc chọn 16 linh vật, đổi mật khẩu có xác thực mật khẩu hiện tại. |
 | Trang chủ | Mục tiêu mỗi ngày, tiến độ, từ cần ôn, lựa chọn cấp độ và chế độ học; khởi động đúng/sai hoặc tiếp tục bài đang dở theo yêu cầu. |
 | Từ vựng | 18 chủ đề, lọc theo cấp độ, xem nghĩa, phát âm, lưu từ yêu thích; tạo và quản lý bộ từ cá nhân. |
 | Học và luyện tập | Flashcard, câu hỏi ngẫu nhiên, gợi ý từng phần, phản hồi đúng/sai, thử lại hoặc bỏ qua. Câu mẫu chỉ xuất hiện khi có dữ liệu phù hợp. |
@@ -62,6 +64,7 @@ Kho mặc định có dữ liệu A1–C1. Giao diện hỗ trợ chọn C2 như
 | Supabase Auth, PostgreSQL | Xác thực tài khoản và lưu nhật ký thay đổi trực tuyến qua API. |
 | Expo SecureStore, Expo Crypto | Lưu thông tin phiên đăng nhập và tạo mã định danh. |
 | Expo Speech, Expo Haptics | Phát âm từ/câu và rung phản hồi trên thiết bị. |
+| Expo ImagePicker, ImageManipulator | Chọn/chụp ảnh, cắt và nén JPEG để đồng bộ hồ sơ. |
 | Node.js Test Runner | Kiểm thử tự động thuật toán và nghiệp vụ. |
 
 ```mermaid
@@ -101,10 +104,14 @@ Nếu sử dụng bản ZIP đầy đủ, giải nén và mở Terminal tại **
 ### Bước 2 — Cài thư viện
 
 ```powershell
-npm.cmd ci
+npm.cmd install
+npx.cmd expo install expo-image-picker expo-image-manipulator
+npx.cmd expo install --fix
 ```
 
 Trên macOS/Linux, sử dụng `npm` và `npx` thay cho `npm.cmd` và `npx.cmd` trong các lệnh tương ứng.
+
+Nếu cập nhật từ 6.0, giữ thư mục dự án hiện tại, `.env` và `package-lock.json`; chạy `npx.cmd expo install expo-image-picker expo-image-manipulator` sau khi áp dụng patch. Bản ZIP đầy đủ 6.1 tạo khóa phiên bản mới khi chạy `npm install`; không mang lockfile cũ không khớp hai thư viện mới.
 
 ### Bước 3 — Cấu hình kết nối Supabase
 
@@ -122,6 +129,14 @@ EXPO_PUBLIC_SUPABASE_KEY=YOUR_PUBLISHABLE_KEY
 ```
 
 Chỉ sử dụng Publishable Key (`sb_publishable_...`). Không sử dụng Secret Key, Service Role Key hoặc mật khẩu cơ sở dữ liệu trong ứng dụng. Không commit `.env` hay thông tin tài khoản cá nhân lên kho công khai. Nếu chưa có máy chủ, thực hiện mục 5 trước khi đăng nhập.
+
+### Cài đặt tài khoản (6.1)
+
+- Vào **Cá nhân → Cài đặt tài khoản**. Chỉnh tên, chọn một trong 16 avatar động vật hoặc chụp/chọn ảnh rồi nhấn **Lưu thay đổi**. Chỉ trường đã chỉnh sửa được gửi, nên tên và avatar có thể đồng bộ độc lập.
+- Với tài khoản hiện có, chạy [`supabase/profile-6.1.sql`](supabase/profile-6.1.sql) một lần trên đúng project cũ trước khi lưu hồ sơ. Đây là thay đổi bổ sung ràng buộc loại sự kiện; không xóa tài khoản, từ vựng hoặc tiến trình.
+- Ảnh được nén JPEG tối đa 40.000 ký tự Base64 (khoảng 30 KB dữ liệu ảnh), lưu trong nhật ký SQLite và PostgreSQL riêng từng tài khoản; không phụ thuộc đường dẫn ảnh tạm và không cần bucket công khai. Nhật ký giữ phiên bản ảnh trước đây; thay avatar không xóa các bản ghi ảnh cũ.
+- Mất mạng: hồ sơ đã nhấn lưu vẫn nằm trong hàng đợi; tự đồng bộ khi có mạng. Thiết bị khác cần cùng tài khoản và bản 6.1 để hiện ảnh/tên mới.
+- **Đổi mật khẩu** cần Internet, mật khẩu hiện tại và xác nhận mật khẩu mới (tối thiểu 8 ký tự). Mật khẩu được gửi qua HTTPS tới Supabase Auth, không ghi vào SQLite hay hàng đợi. Nếu cần đăng nhập lại, dữ liệu chưa đồng bộ vẫn ở thiết bị. Tên hiển thị là hồ sơ trong ứng dụng, không thay đổi email hoặc metadata tên đăng ký trong Supabase Auth.
 
 ### Phát âm và trải nghiệm học
 
@@ -168,7 +183,7 @@ Trong Terminal Metro, nhấn `r` để tải lại ứng dụng, `Ctrl + C` đ�
 
 ## 5. Khởi tạo máy chủ (chỉ một lần)
 
-Chỉ người quản trị triển khai cần thực hiện mục này. Người kiểm tra sử dụng máy chủ hiện có không phải tạo lại project hay chạy lại SQL.
+Chỉ người quản trị triển khai cần thực hiện mục này. Nếu đã có máy chủ WordCraft 6.0, chỉ chạy file `supabase/profile-6.1.sql` một lần; không cần tạo project mới. Người kiểm tra không cần chạy SQL nếu máy chủ đã cập nhật.
 
 1. Mở [Supabase Dashboard](https://supabase.com/dashboard), tạo hoặc chọn project dùng chung.
 2. Vào **SQL Editor → New query**, dán toàn bộ nội dung [`supabase/schema.sql`](supabase/schema.sql), rồi nhấn **Run**.
@@ -209,7 +224,7 @@ npm.cmd test
 npx.cmd expo-doctor@latest
 ```
 
-**45/45 bài kiểm thử tự động đạt** khi chạy lại mã nguồn bàn giao bằng Node.js 22.16.0. Phạm vi gồm SRS, dữ liệu từ vựng, bài tập, cá nhân hóa, đồng bộ SQLite mô phỏng, xác thực, chọn giọng theo locale, chống chồng âm thanh, tính tỷ lệ kết quả và các kiểm tra hồi quy.
+**55/55 bài kiểm thử tự động đạt** khi chạy lại mã nguồn bàn giao bằng Node.js 22.16.0. Phạm vi gồm SRS, dữ liệu từ vựng, bài tập, cá nhân hóa, đồng bộ SQLite mô phỏng, xác thực, chọn giọng theo locale, chống chồng âm thanh, tính tỷ lệ kết quả đồng bộ hồ sơ độc lập, xác thực đổi mật khẩu và các kiểm tra hồi quy. Chưa chạy cài dependency mới, Metro hay Expo Doctor 6.1 trong môi trường bàn giao do không truy cập npm registry; cần kiểm tra camera, thư viện ảnh, Auth và Supabase thật trên thiết bị.
 
 | Kịch bản kiểm tra thực tế | Kết quả mong đợi |
 | --- | --- |
@@ -219,6 +234,8 @@ npx.cmd expo-doctor@latest
 | Mất mạng khi học, sau đó kết nối lại | Lượt học cục bộ được gửi lại, không tính trùng. |
 | Đăng nhập tài khoản khác | Không hiển thị dữ liệu học của tài khoản trước. |
 | Reload, mở lại bài dang dở | Về trang chủ; chủ động bấm Học tiếp. |
+| Đổi tên/ảnh trên thiết bị A, mở tài khoản trên B | Sau khi đồng bộ, tên/ảnh mới xuất hiện; lịch sử học không đổi. |
+| Đổi mật khẩu | Mật khẩu cũ sai bị từ chối; mật khẩu mới dùng cho đúng tài khoản, giữ nguyên ID. |
 | Nhập mật khẩu/đáp án khi có bàn phím | Ô đang nhập và thao tác cần thiết không bị che. |
 
 Bảng trên là kịch bản nghiệm thu đề xuất, không phải kết quả đã chạy trên mọi thiết bị. Bộ test tự động không thay thế kiểm thử Supabase thực tế, RLS, nghe thử giọng và giao diện/hiệu ứng trên Android/iOS. Bản nâng cấp được kiểm tra cú pháp JS/JSX, chưa chạy Metro hay nghe trực tiếp trên thiết bị trong môi trường bàn giao.
@@ -233,6 +250,8 @@ WordCraft/
 ├── assets/                    # Tài nguyên ứng dụng
 ├── data/                      # Bộ từ vựng và giấy phép nguồn dữ liệu
 ├── src/
+│   ├── AccountSettings.js      # Hồ sơ, avatar, đổi mật khẩu
+│   ├── profile-core.cjs       # Kiểm tra dữ liệu hồ sơ
 │   ├── StudyScreen.js          # Màn hình học và tương tác
 │   ├── LearningMotion.js       # Hiệu ứng, biểu đồ và hành trình
 │   ├── learning-metrics.cjs    # Tính thống kê và cấp độ
@@ -256,7 +275,7 @@ WordCraft/
 ├── .env.example               # Mẫu cấu hình môi trường
 ├── .gitignore                 # Quy tắc loại trừ file cục bộ
 ├── package.json               # Khai báo thư viện và lệnh chạy
-└── package-lock.json          # Khóa phiên bản thư viện
+└── package-lock.json          # Được tạo/cập nhật khi cài thư viện
 ```
 
 ## 9. Xử lý lỗi thường gặp

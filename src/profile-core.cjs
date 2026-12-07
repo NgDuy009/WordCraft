@@ -1,0 +1,9 @@
+const AVATARS=Object.freeze({fox:'🦊',cat:'🐱',dog:'🐶',panda:'🐼',rabbit:'🐰',bear:'🐻',koala:'🐨',tiger:'🐯',lion:'🦁',owl:'🦉',penguin:'🐧',frog:'🐸',otter:'🦦',deer:'🦌',whale:'🐳',butterfly:'🦋'});
+const DEFAULT_AVATAR=Object.freeze({type:'emoji',value:'fox'});
+const MAX_PHOTO=40000;
+function normalizeName(value){if(typeof value!=='string')throw Error('Tên không hợp lệ.');const name=value.trim().replace(/\s+/gu,' ');if(!name||[...name].length>40||/[\p{Cc}\p{Cf}]/u.test(name))throw Error('Nhập tên từ 1 đến 40 ký tự, không chứa ký tự điều khiển.');return name;}
+function normalizeAvatar(a){if(a?.type==='emoji'&&Object.hasOwn(AVATARS,a.value))return {type:'emoji',value:a.value};if(a?.type==='photo'&&typeof a.value==='string'&&a.value.length<=MAX_PHOTO&&a.value.startsWith('/9j/')&&a.value.length%4===0&&/^[A-Za-z0-9+/]+={0,2}$/.test(a.value))return {type:'photo',value:a.value};throw Error('Ảnh đại diện không hợp lệ hoặc quá lớn.');}
+function normalizeProfilePatch(p){const out={};if(Object.hasOwn(p,'name'))out.name=normalizeName(p.name);if(Object.hasOwn(p,'avatar'))out.avatar=normalizeAvatar(p.avatar);if(!Object.keys(out).length)throw Error('Không có thay đổi.');return out;}
+function profileView(user,nameEvent,avatarEvent){if(!user)return null;let name=user.name,avatar=DEFAULT_AVATAR;try{if(nameEvent)name=normalizeName(JSON.parse(nameEvent.payload).name);}catch{}try{if(avatarEvent)avatar=normalizeAvatar(JSON.parse(avatarEvent.payload).avatar);}catch{}return {...user,name,avatar};}
+function validatePassword(current,next){if(typeof current!=='string'||!current.length)throw Error('Nhập mật khẩu hiện tại.');if(typeof next!=='string'||[...next].length<8||next.length>128||!next.trim())throw Error('Mật khẩu mới cần từ 8 đến 128 ký tự.');if(current===next)throw Error('Mật khẩu mới phải khác mật khẩu hiện tại.');}
+module.exports={AVATARS,DEFAULT_AVATAR,MAX_PHOTO,normalizeName,normalizeAvatar,normalizeProfilePatch,profileView,validatePassword};

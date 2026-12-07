@@ -4,7 +4,7 @@ create table if not exists public.wordcraft_events (
  user_id uuid not null references auth.users(id) on delete cascade,
  event_id text not null check (length(event_id) between 1 and 120),
  seq bigint generated always as identity,
- kind text not null check (kind in ('settings','preferences','topic','word','delete_topic','delete_word','favorite','review','detail','baseline','lesson')),
+ kind text not null check (kind in ('settings','preferences','topic','word','delete_topic','delete_word','favorite','review','detail','baseline','lesson','profile')),
  payload jsonb not null check (jsonb_typeof(payload)='object' and octet_length(payload::text)<=65536),
  primary key(user_id,event_id), unique(seq)
 );
