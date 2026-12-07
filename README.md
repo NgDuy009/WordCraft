@@ -15,8 +15,6 @@
 
 WordCraft là ứng dụng học từ vựng tiếng Anh theo phương pháp lặp lại ngắt quãng (Spaced Repetition), kết hợp flashcard, bài tập tương tác và lộ trình học theo sở thích. Ứng dụng sử dụng SQLite để lưu dữ liệu trên thiết bị, Zustand để quản lý trạng thái và Supabase để xác thực tài khoản, đồng bộ tiến trình giữa các thiết bị.
 
-Phiên bản mã nguồn hiện tại tích hợp các cập nhật đến **5.3**. Tên thư mục dự án và số phiên bản trong `package.json` có thể vẫn là tên cũ.
-
 | Kho từ vựng mặc định | Chủ đề mặc định | Dạng bài tập |
 | :---: | :---: | :---: |
 | **3.524 mục từ** | **18 chủ đề** | **7 dạng** |
@@ -110,7 +108,7 @@ Trên macOS/Linux, sử dụng `npm` và `npx` thay cho `npm.cmd` và `npx.cmd` 
 
 ### Bước 3 — Cấu hình kết nối Supabase
 
-Nếu đã được cung cấp file `.env` hợp lệ, đặt file này cạnh `package.json` và chuyển sang bước 4. Nếu chưa có, trên Windows chạy:
+Bản ZIP bàn giao có sẵn `.env` từ dự án người dùng, chỉ gồm URL và Publishable Key. Nếu tải từ GitHub hoặc đã thay máy chủ, đặt file `.env` hợp lệ cạnh `package.json`. Nếu file đã có, chuyển sang bước 4. Nếu chưa có, trên Windows chạy:
 
 ```powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Configure-Cloud.ps1
@@ -124,6 +122,14 @@ EXPO_PUBLIC_SUPABASE_KEY=YOUR_PUBLISHABLE_KEY
 ```
 
 Chỉ sử dụng Publishable Key (`sb_publishable_...`). Không sử dụng Secret Key, Service Role Key hoặc mật khẩu cơ sở dữ liệu trong ứng dụng. Không commit `.env` hay thông tin tài khoản cá nhân lên kho công khai. Nếu chưa có máy chủ, thực hiện mục 5 trước khi đăng nhập.
+
+### Phát âm và trải nghiệm học
+
+- Trong **Cá nhân → Giọng phát âm**, chọn Mỹ (en-US) hoặc Anh (en-GB). Ứng dụng tự dò giọng đúng vùng từ `expo-speech`, ưu tiên Premium/Enhanced nếu hệ điều hành cung cấp. Có nghe thử tốc độ tự nhiên và tốc độ chậm. Không tự thay bằng giọng tiếng Việt hay vùng tiếng Anh khác khi thiếu giọng.
+- iOS: cài giọng tiếng Anh phù hợp trong Cài đặt → Trợ năng → Nội dung được đọc / Read & Speak; tắt chế độ im lặng nếu không có âm thanh. Android: tải dữ liệu giọng tương ứng trong cài đặt chuyển văn bản thành giọng nói. Giọng và độ chính xác thực tế phụ thuộc bộ TTS, ngữ cảnh và gói giọng trên điện thoại; chưa phải bản thu âm người bản địa cho từng mục từ.
+- Trả lời đúng: lật thẻ, pháo giấy, rung phản hồi nếu bật, ghi nhận chuỗi đúng liên tiếp. Trả lời sai: màu cảnh báo, phản hồi và lịch ôn theo SRS. Hiệu ứng tôn trọng cài đặt giảm chuyển động của hệ điều hành.
+- Tổng kết: đếm số động, biểu đồ phần trăm đúng lần đầu, sai lần đầu (không bỏ qua) và bỏ qua, thống kê câu giải đúng cuối cùng, dùng gợi ý và chuỗi đúng. Tỷ lệ được làm tròn và phân bổ để tổng ba nhóm bằng 100%. Các nhóm không tính trùng.
+- Bản đồ hành trình sử dụng dữ liệu thật theo cấp độ. Hoàn thành mốc nghĩa là đã học hết số từ của mốc, không đồng nghĩa đã thuộc toàn bộ hoặc đạt chứng chỉ CEFR. C2 chưa có từ mặc định.
 
 ### Bước 4 — Khởi động Expo
 
@@ -203,7 +209,7 @@ npm.cmd test
 npx.cmd expo-doctor@latest
 ```
 
-**37/37 bài kiểm thử tự động đạt** khi chạy lại mã nguồn bàn giao bằng Node.js 22.16.0. Phạm vi gồm SRS, dữ liệu từ vựng, bài tập, cá nhân hóa, đồng bộ SQLite mô phỏng, xác thực và các kiểm tra hồi quy.
+**45/45 bài kiểm thử tự động đạt** khi chạy lại mã nguồn bàn giao bằng Node.js 22.16.0. Phạm vi gồm SRS, dữ liệu từ vựng, bài tập, cá nhân hóa, đồng bộ SQLite mô phỏng, xác thực, chọn giọng theo locale, chống chồng âm thanh, tính tỷ lệ kết quả và các kiểm tra hồi quy.
 
 | Kịch bản kiểm tra thực tế | Kết quả mong đợi |
 | --- | --- |
@@ -215,7 +221,7 @@ npx.cmd expo-doctor@latest
 | Reload, mở lại bài dang dở | Về trang chủ; chủ động bấm Học tiếp. |
 | Nhập mật khẩu/đáp án khi có bàn phím | Ô đang nhập và thao tác cần thiết không bị che. |
 
-Bảng trên là kịch bản nghiệm thu đề xuất, không phải kết quả đã chạy trên mọi thiết bị. Bộ test tự động không thay thế kiểm thử Supabase thực tế, RLS và giao diện trên Android/iOS.
+Bảng trên là kịch bản nghiệm thu đề xuất, không phải kết quả đã chạy trên mọi thiết bị. Bộ test tự động không thay thế kiểm thử Supabase thực tế, RLS, nghe thử giọng và giao diện/hiệu ứng trên Android/iOS. Bản nâng cấp được kiểm tra cú pháp JS/JSX, chưa chạy Metro hay nghe trực tiếp trên thiết bị trong môi trường bàn giao.
 
 ## 8. Cấu trúc mã nguồn
 
@@ -228,6 +234,10 @@ WordCraft/
 ├── data/                      # Bộ từ vựng và giấy phép nguồn dữ liệu
 ├── src/
 │   ├── StudyScreen.js          # Màn hình học và tương tác
+│   ├── LearningMotion.js       # Hiệu ứng, biểu đồ và hành trình
+│   ├── learning-metrics.cjs    # Tính thống kê và cấp độ
+│   ├── speech.js               # Điều phối phát âm Expo Speech
+│   ├── pronunciation.cjs       # Chọn giọng, xử lý yêu cầu phát âm
 │   ├── store.js                # Trạng thái toàn cục Zustand
 │   ├── db.js                   # SQLite và truy vấn dữ liệu
 │   ├── cloud.js                # API Supabase Auth và dữ liệu
