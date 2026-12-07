@@ -15,7 +15,6 @@
 
 WordCraft là ứng dụng học từ vựng tiếng Anh theo phương pháp lặp lại ngắt quãng (Spaced Repetition), kết hợp flashcard, bài tập tương tác và lộ trình học theo sở thích. Ứng dụng sử dụng SQLite để lưu dữ liệu trên thiết bị, Zustand để quản lý trạng thái và Supabase để xác thực tài khoản, đồng bộ tiến trình giữa các thiết bị.
 
-Phiên bản **WordCraft 6.1** bổ sung cài đặt tài khoản (đổi tên hiển thị, ảnh đại diện và mật khẩu), giữ các cải tiến phát âm, hiệu ứng, thống kê và hành trình của 6.0. Không thay đổi định danh ứng dụng, ID từ vựng hoặc cấu trúc dữ liệu học hiện có.
 
 | Kho từ vựng mặc định | Chủ đề mặc định | Dạng bài tập |
 | :---: | :---: | :---: |
