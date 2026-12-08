@@ -2,13 +2,14 @@
   "expo": {
     "name": "WordCraft",
     "slug": "wordcraft-vocabulary",
-    "version": "1.0.0",
+    "version": "1.3.0",
     "orientation": "default",
     "userInterfaceStyle": "light",
     "icon": "./assets/icon.png",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.wordcraft.vocabulary"
+      "bundleIdentifier": "com.wordcraft.vocabulary",
+      "buildNumber": "4"
     },
     "android": {
       "package": "com.wordcraft.vocabulary",
@@ -16,7 +17,8 @@
         "foregroundImage": "./assets/icon.png",
         "backgroundColor": "#6750D9"
       },
-      "softwareKeyboardLayoutMode": "resize"
+      "softwareKeyboardLayoutMode": "resize",
+      "versionCode": 4
     },
     "plugins": [
       "expo-sqlite",
@@ -29,6 +31,12 @@
           "microphonePermission": false
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "12fcbf7f-6d39-466b-8346-657d726de603"
+      }
+    },
+    "owner": "duytn2107"
   }
 }

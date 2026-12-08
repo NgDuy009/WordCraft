@@ -1,0 +1,10 @@
+node_modules/
+.expo/
+.vscode/
+.git/
+.wordcraft-backup*/
+*.bak
+*.log
+.env
+.env.*
+!.env.example

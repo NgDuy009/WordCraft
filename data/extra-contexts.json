@@ -1,0 +1,620 @@
+{
+  "banana": [
+    "quả chuối",
+    "Which fruit would you like?",
+    "I would like a banana.",
+    "Tôi muốn một quả chuối."
+  ],
+  "orange": [
+    "quả cam",
+    "What fruit is in your bag?",
+    "There is an orange in my bag.",
+    "Có một quả cam trong túi của tôi."
+  ],
+  "carrot": [
+    "cà rốt",
+    "What are you cutting?",
+    "I am cutting a carrot.",
+    "Tôi đang cắt một củ cà rốt."
+  ],
+  "potato": [
+    "khoai tây",
+    "What will you cook?",
+    "I will cook a potato.",
+    "Tôi sẽ nấu một củ khoai tây."
+  ],
+  "tomato": [
+    "cà chua",
+    "What is in the salad?",
+    "There is a tomato in the salad.",
+    "Có một quả cà chua trong món salad."
+  ],
+  "bread": [
+    "bánh mì",
+    "What did you buy?",
+    "I bought some bread.",
+    "Tôi đã mua một ít bánh mì."
+  ],
+  "milk": [
+    "sữa",
+    "What do you drink in the morning?",
+    "I drink milk in the morning.",
+    "Tôi uống sữa vào buổi sáng."
+  ],
+  "egg": [
+    "trứng",
+    "What did you cook?",
+    "I cooked an egg.",
+    "Tôi đã nấu một quả trứng."
+  ],
+  "cheese": [
+    "phô mai",
+    "What is in the sandwich?",
+    "There is cheese in the sandwich.",
+    "Có phô mai trong bánh mì kẹp."
+  ],
+  "cake": [
+    "bánh ngọt",
+    "What did she make?",
+    "She made a cake.",
+    "Cô ấy đã làm một chiếc bánh ngọt."
+  ],
+  "sandwich": [
+    "bánh mì kẹp",
+    "What will you eat for lunch?",
+    "I will eat a sandwich.",
+    "Tôi sẽ ăn một chiếc bánh mì kẹp."
+  ],
+  "fish": [
+    "cá",
+    "What can you see in the pond?",
+    "I can see a fish.",
+    "Tôi có thể nhìn thấy một con cá."
+  ],
+  "bird": [
+    "chim",
+    "What is in the tree?",
+    "A bird is in the tree.",
+    "Một con chim ở trên cây."
+  ],
+  "horse": [
+    "ngựa",
+    "What animal did you see?",
+    "I saw a horse on the farm.",
+    "Tôi thấy một con ngựa ở trang trại."
+  ],
+  "cow": [
+    "bò",
+    "Which animal gives milk?",
+    "A cow gives milk.",
+    "Bò cho sữa."
+  ],
+  "rabbit": [
+    "thỏ",
+    "What animal does she have?",
+    "She has a rabbit.",
+    "Cô ấy có một con thỏ."
+  ],
+  "elephant": [
+    "voi",
+    "What animal is very large?",
+    "An elephant is very large.",
+    "Voi là một loài động vật rất lớn."
+  ],
+  "lion": [
+    "sư tử",
+    "What animal did you see at the zoo?",
+    "We saw a lion.",
+    "Chúng tôi đã thấy một con sư tử."
+  ],
+  "butterfly": [
+    "bướm",
+    "What is on the flower?",
+    "A butterfly is on the flower.",
+    "Một con bướm đậu trên bông hoa."
+  ],
+  "bee": [
+    "ong",
+    "What insect is near the flower?",
+    "A bee is near the flower.",
+    "Một con ong ở gần bông hoa."
+  ],
+  "car": [
+    "ô tô",
+    "How will you go to town?",
+    "We will go by car.",
+    "Chúng tôi sẽ đi bằng ô tô."
+  ],
+  "plane": [
+    "máy bay",
+    "How did you travel to London?",
+    "I travelled by plane.",
+    "Tôi đã đi bằng máy bay."
+  ],
+  "bicycle": [
+    "xe đạp",
+    "What do you ride to school?",
+    "I ride a bicycle to school.",
+    "Tôi đi xe đạp đến trường."
+  ],
+  "motorcycle": [
+    "xe máy",
+    "What does he ride?",
+    "He rides a motorcycle.",
+    "Anh ấy đi xe máy."
+  ],
+  "truck": [
+    "xe tải",
+    "What is carrying the boxes?",
+    "A truck is carrying the boxes.",
+    "Một chiếc xe tải đang chở các thùng hàng."
+  ],
+  "pen": [
+    "bút mực",
+    "What are you writing with?",
+    "I am writing with a pen.",
+    "Tôi đang viết bằng bút mực."
+  ],
+  "pencil": [
+    "bút chì",
+    "What do you use to draw?",
+    "I use a pencil to draw.",
+    "Tôi dùng bút chì để vẽ."
+  ],
+  "notebook": [
+    "vở",
+    "Where do you write your notes?",
+    "I write in my notebook.",
+    "Tôi viết trong vở của mình."
+  ],
+  "chair": [
+    "ghế",
+    "Where can I sit?",
+    "You can sit on that chair.",
+    "Bạn có thể ngồi trên chiếc ghế kia."
+  ],
+  "bed": [
+    "giường",
+    "Where do you sleep?",
+    "I sleep in my bed.",
+    "Tôi ngủ trên giường của mình."
+  ],
+  "door": [
+    "cửa",
+    "What should I close?",
+    "Please close the door.",
+    "Vui lòng đóng cửa."
+  ],
+  "window": [
+    "cửa sổ",
+    "What should I open?",
+    "Please open the window.",
+    "Vui lòng mở cửa sổ."
+  ],
+  "key": [
+    "chìa khóa",
+    "What did you lose?",
+    "I lost my key.",
+    "Tôi đã làm mất chìa khóa."
+  ],
+  "watch": [
+    "đồng hồ đeo tay",
+    "What are you wearing on your wrist?",
+    "I am wearing a watch.",
+    "Tôi đang đeo đồng hồ."
+  ],
+  "phone": [
+    "điện thoại",
+    "What did you leave at home?",
+    "I left my phone at home.",
+    "Tôi đã để điện thoại ở nhà."
+  ],
+  "laptop": [
+    "máy tính xách tay",
+    "What do you use for online lessons?",
+    "I use a laptop for online lessons.",
+    "Tôi dùng máy tính xách tay để học trực tuyến."
+  ],
+  "umbrella": [
+    "cái ô",
+    "What will you take in the rain?",
+    "I will take an umbrella.",
+    "Tôi sẽ mang theo một chiếc ô."
+  ],
+  "shoe": [
+    "giày",
+    "What needs cleaning?",
+    "My shoe needs cleaning.",
+    "Giày của tôi cần được làm sạch."
+  ],
+  "shirt": [
+    "áo sơ mi",
+    "What is he wearing?",
+    "He is wearing a blue shirt.",
+    "Anh ấy đang mặc một chiếc áo sơ mi màu xanh."
+  ],
+  "dress": [
+    "váy",
+    "What is she wearing?",
+    "She is wearing a red dress.",
+    "Cô ấy đang mặc một chiếc váy màu đỏ."
+  ],
+  "coat": [
+    "áo khoác",
+    "What do you wear when it is cold?",
+    "I wear a warm coat.",
+    "Tôi mặc một chiếc áo khoác ấm."
+  ],
+  "spoon": [
+    "thìa",
+    "What do you eat soup with?",
+    "I eat soup with a spoon.",
+    "Tôi ăn súp bằng thìa."
+  ],
+  "flower": [
+    "hoa",
+    "What is growing in the garden?",
+    "A flower is growing in the garden.",
+    "Một bông hoa đang mọc trong vườn."
+  ],
+  "tree": [
+    "cây",
+    "Where is the bird sitting?",
+    "The bird is sitting in a tree.",
+    "Con chim đang đậu trên cây."
+  ],
+  "moon": [
+    "mặt trăng",
+    "What can you see at night?",
+    "I can see the moon.",
+    "Tôi có thể nhìn thấy mặt trăng."
+  ],
+  "star": [
+    "ngôi sao",
+    "What is shining in the sky?",
+    "A star is shining in the sky.",
+    "Một ngôi sao đang tỏa sáng trên bầu trời."
+  ],
+  "mountain": [
+    "núi",
+    "What can you see in the distance?",
+    "I can see a mountain.",
+    "Tôi có thể nhìn thấy một ngọn núi."
+  ],
+  "beach": [
+    "bãi biển",
+    "Where will you spend the afternoon?",
+    "We will spend the afternoon at the beach.",
+    "Chúng tôi sẽ dành buổi chiều ở bãi biển."
+  ],
+  "bridge": [
+    "cầu",
+    "How will you cross the river?",
+    "We will cross the bridge.",
+    "Chúng tôi sẽ đi qua cây cầu."
+  ],
+  "map": [
+    "bản đồ",
+    "What do you use to find the way?",
+    "I use a map to find the way.",
+    "Tôi dùng bản đồ để tìm đường."
+  ],
+  "hospital": [
+    "bệnh viện",
+    "Where does your uncle work?",
+    "My uncle works at a hospital.",
+    "Chú tôi làm việc tại bệnh viện."
+  ],
+  "bank": [
+    "ngân hàng",
+    "Where can you get cash?",
+    "I can get cash at the bank.",
+    "Tôi có thể lấy tiền mặt ở ngân hàng."
+  ],
+  "keyboard": [
+    "bàn phím",
+    "What do you type with?",
+    "I type with a keyboard.",
+    "Tôi gõ bằng bàn phím."
+  ],
+  "printer": [
+    "máy in",
+    "What do you use to print documents?",
+    "I use a printer to print documents.",
+    "Tôi dùng máy in để in tài liệu."
+  ],
+  "robot": [
+    "rô-bốt",
+    "What is moving around the lab?",
+    "A robot is moving around the lab.",
+    "Một rô-bốt đang di chuyển trong phòng thí nghiệm."
+  ],
+  "brush": [
+    "chải",
+    "What do you do before school?",
+    "I brush my hair every morning.",
+    "Tôi chải tóc mỗi sáng."
+  ],
+  "century": [
+    "thế kỷ",
+    "How long is this period?",
+    "A century has one hundred years.",
+    "Một thế kỷ có một trăm năm."
+  ],
+  "create": [
+    "tạo",
+    "What can we do with these tools?",
+    "We can create a new design.",
+    "Chúng ta có thể tạo một thiết kế mới."
+  ],
+  "consume": [
+    "tiêu thụ",
+    "Why should we turn off the lights?",
+    "Lights consume electricity.",
+    "Đèn tiêu thụ điện."
+  ],
+  "agree": [
+    "đồng ý",
+    "Do you have the same opinion?",
+    "I agree with your idea.",
+    "Tôi đồng ý với ý tưởng của bạn."
+  ],
+  "add": [
+    "thêm",
+    "What should I do next?",
+    "Please add some sugar.",
+    "Hãy thêm một ít đường."
+  ],
+  "address": [
+    "địa chỉ",
+    "Where should I send the letter?",
+    "Please write your address.",
+    "Hãy viết địa chỉ của bạn."
+  ],
+  "afraid": [
+    "sợ hãi",
+    "How do you feel in the dark?",
+    "I am afraid of the dark.",
+    "Tôi sợ bóng tối."
+  ],
+  "afternoon": [
+    "buổi chiều",
+    "When do we meet?",
+    "We meet in the afternoon.",
+    "Chúng ta gặp nhau vào buổi chiều."
+  ],
+  "age": [
+    "tuổi",
+    "What does the form ask for?",
+    "Please tell me your age.",
+    "Hãy cho tôi biết tuổi của bạn."
+  ],
+  "advice": [
+    "lời khuyên",
+    "What did the teacher give you?",
+    "I need some advice.",
+    "Tôi cần một vài lời khuyên."
+  ],
+  "actress": [
+    "nữ diễn viên",
+    "Who is in the film?",
+    "The actress is on stage.",
+    "Nữ diễn viên đang ở trên sân khấu."
+  ],
+  "activity": [
+    "hoạt động",
+    "What do you enjoy at school?",
+    "This activity is fun.",
+    "Hoạt động này rất vui."
+  ],
+  "action": [
+    "hành động",
+    "What should we do now?",
+    "We must take action now.",
+    "Chúng ta phải hành động ngay."
+  ],
+  "arrive": [
+    "đến",
+    "When will you get here?",
+    "I will arrive at six.",
+    "Tôi sẽ đến lúc sáu giờ."
+  ],
+  "borrow": [
+    "mượn",
+    "May I use your book?",
+    "Can I borrow your book?",
+    "Tôi có thể mượn sách của bạn không?"
+  ],
+  "lend": [
+    "cho mượn",
+    "Can you help me?",
+    "Please lend me a pen.",
+    "Hãy cho tôi mượn một cây bút."
+  ],
+  "meet": [
+    "gặp",
+    "Where shall we go?",
+    "Let us meet at the library.",
+    "Chúng ta hãy gặp nhau ở thư viện."
+  ],
+  "wake up": [
+    "thức dậy",
+    "When do you get up?",
+    "I wake up at seven.",
+    "Tôi thức dậy lúc bảy giờ."
+  ],
+  "open": [
+    "mở",
+    "What should I do with the window?",
+    "Please open the window.",
+    "Hãy mở cửa sổ."
+  ],
+  "close": [
+    "đóng",
+    "What should I do before leaving?",
+    "Please close the door.",
+    "Hãy đóng cửa."
+  ],
+  "clean": [
+    "dọn dẹp",
+    "What do you do on Sundays?",
+    "I clean my room on Sundays.",
+    "Tôi dọn dẹp phòng vào Chủ nhật."
+  ],
+  "wash": [
+    "rửa",
+    "What do you do before eating?",
+    "Wash your hands before lunch.",
+    "Hãy rửa tay trước bữa trưa."
+  ],
+  "smile": [
+    "mỉm cười",
+    "What do you do when you are happy?",
+    "I smile when I am happy.",
+    "Tôi mỉm cười khi vui."
+  ],
+  "cry": [
+    "khóc",
+    "How does the child react?",
+    "Children sometimes cry.",
+    "Trẻ em đôi khi khóc."
+  ],
+  "laugh": [
+    "cười",
+    "What happens when you hear a joke?",
+    "We laugh at funny stories.",
+    "Chúng tôi cười khi nghe những câu chuyện hài hước."
+  ],
+  "carry": [
+    "mang",
+    "Can you help with this bag?",
+    "I can carry the bag.",
+    "Tôi có thể mang chiếc túi."
+  ],
+  "learn": [
+    "học hỏi",
+    "Why do you read books?",
+    "I learn something new every day.",
+    "Tôi học hỏi điều mới mỗi ngày."
+  ],
+  "teach": [
+    "dạy",
+    "What do you do at school?",
+    "I teach English at school.",
+    "Tôi dạy tiếng Anh ở trường."
+  ],
+  "think": [
+    "nghĩ",
+    "What should we do before answering?",
+    "Think before you answer.",
+    "Hãy suy nghĩ trước khi trả lời."
+  ],
+  "understand": [
+    "hiểu",
+    "Do you know what I mean?",
+    "I understand the question.",
+    "Tôi hiểu câu hỏi."
+  ],
+  "remember": [
+    "nhớ",
+    "Do not lose this information.",
+    "Please remember my name.",
+    "Hãy nhớ tên tôi."
+  ],
+  "forget": [
+    "quên",
+    "What should you remember?",
+    "Do not forget your keys.",
+    "Đừng quên chìa khóa của bạn."
+  ],
+  "choose": [
+    "chọn",
+    "Which one do you want?",
+    "You can choose a book.",
+    "Bạn có thể chọn một quyển sách."
+  ],
+  "find": [
+    "tìm",
+    "Where is your phone?",
+    "I cannot find my phone.",
+    "Tôi không thể tìm thấy điện thoại của mình."
+  ],
+  "lose": [
+    "thua",
+    "What can happen in a game?",
+    "We may lose the game.",
+    "Chúng ta có thể thua trận đấu."
+  ],
+  "start": [
+    "bắt đầu",
+    "When do we begin?",
+    "We start class at eight.",
+    "Chúng tôi bắt đầu buổi học lúc tám giờ."
+  ],
+  "finish": [
+    "kết thúc",
+    "What must we do before dinner?",
+    "I must finish my homework.",
+    "Tôi phải hoàn thành bài tập về nhà."
+  ],
+  "walk": [
+    "đi bộ",
+    "How do you go to school?",
+    "I walk to school.",
+    "Tôi đi bộ đến trường."
+  ],
+  "run": [
+    "chạy",
+    "How do you exercise?",
+    "I run in the park.",
+    "Tôi chạy trong công viên."
+  ],
+  "swim": [
+    "bơi",
+    "What do you do at the pool?",
+    "I can swim well.",
+    "Tôi có thể bơi giỏi."
+  ],
+  "dance": [
+    "nhảy",
+    "What do you do at parties?",
+    "We dance to music.",
+    "Chúng tôi nhảy theo nhạc."
+  ],
+  "sing": [
+    "hát",
+    "What do you do in the choir?",
+    "We sing together.",
+    "Chúng tôi hát cùng nhau."
+  ],
+  "drive": [
+    "lái xe",
+    "How do you go to work?",
+    "I drive to work.",
+    "Tôi lái xe đi làm."
+  ],
+  "eat": [
+    "ăn",
+    "What do you do at noon?",
+    "I eat lunch at noon.",
+    "Tôi ăn trưa vào buổi trưa."
+  ],
+  "sleep": [
+    "ngủ",
+    "What do you do at night?",
+    "I sleep for eight hours.",
+    "Tôi ngủ tám tiếng."
+  ],
+  "work": [
+    "làm việc",
+    "What do you do on weekdays?",
+    "I work from Monday to Friday.",
+    "Tôi làm việc từ thứ Hai đến thứ Sáu."
+  ],
+  "study": [
+    "học",
+    "What do you do after school?",
+    "I study English after school.",
+    "Tôi học tiếng Anh sau giờ học."
+  ]
+}

@@ -1,0 +1,1394 @@
+{
+  "apple": {
+    "word": "apple",
+    "vi": "quả táo",
+    "id": "w:apple",
+    "asset": "apple.png"
+  },
+  "banana": {
+    "word": "banana",
+    "vi": "quả chuối",
+    "id": "w:banana",
+    "asset": "banana.png"
+  },
+  "orange": {
+    "word": "orange",
+    "vi": "quả cam",
+    "id": "w:orange",
+    "asset": "orange.png"
+  },
+  "lemon": {
+    "word": "lemon",
+    "vi": "chanh",
+    "id": "w:lemon",
+    "asset": "lemon.png"
+  },
+  "grape": {
+    "word": "grape",
+    "vi": "quả nho",
+    "id": "w:grape",
+    "asset": "grape.png"
+  },
+  "watermelon": {
+    "word": "watermelon",
+    "vi": "dưa hấu",
+    "id": "w:watermelon",
+    "asset": "watermelon.png"
+  },
+  "carrot": {
+    "word": "carrot",
+    "vi": "cà rốt",
+    "id": "w:carrot",
+    "asset": "carrot.png"
+  },
+  "potato": {
+    "word": "potato",
+    "vi": "khoai tây",
+    "id": "w:potato",
+    "asset": "potato.png"
+  },
+  "tomato": {
+    "word": "tomato",
+    "vi": "cà chua",
+    "id": "w:tomato",
+    "asset": "tomato.png"
+  },
+  "onion": {
+    "word": "onion",
+    "vi": "hành tây",
+    "id": "w:onion",
+    "asset": "onion.png"
+  },
+  "bread": {
+    "word": "bread",
+    "vi": "bánh mì",
+    "id": "w:bread",
+    "asset": "bread.png"
+  },
+  "rice": {
+    "word": "rice",
+    "vi": "cơm",
+    "id": "w:rice",
+    "asset": "rice.png"
+  },
+  "egg": {
+    "word": "egg",
+    "vi": "trứng",
+    "id": "w:egg",
+    "asset": "egg.png"
+  },
+  "milk": {
+    "word": "milk",
+    "vi": "sữa",
+    "id": "w:milk",
+    "asset": "milk.png"
+  },
+  "water": {
+    "word": "water",
+    "vi": "nước",
+    "id": "w:water",
+    "asset": "water.png"
+  },
+  "coffee": {
+    "word": "coffee",
+    "vi": "cà phê",
+    "id": "w:coffee",
+    "asset": "coffee.png"
+  },
+  "tea": {
+    "word": "tea",
+    "vi": "trà",
+    "id": "w:tea",
+    "asset": "tea.png"
+  },
+  "cheese": {
+    "word": "cheese",
+    "vi": "phô mai",
+    "id": "w:cheese",
+    "asset": "cheese.png"
+  },
+  "cake": {
+    "word": "cake",
+    "vi": "bánh ngọt",
+    "id": "w:cake",
+    "asset": "cake.png"
+  },
+  "sandwich": {
+    "word": "sandwich",
+    "vi": "bánh mì kẹp",
+    "id": "w:sandwich",
+    "asset": "sandwich.png"
+  },
+  "fish": {
+    "word": "fish",
+    "vi": "cá",
+    "id": "w:fish",
+    "asset": "fish.png"
+  },
+  "chicken": {
+    "word": "chicken",
+    "vi": "thịt gà",
+    "id": "w:chicken",
+    "asset": "chicken.png"
+  },
+  "dog": {
+    "word": "dog",
+    "vi": "chó",
+    "id": "w:dog",
+    "asset": "dog.png"
+  },
+  "cat": {
+    "word": "cat",
+    "vi": "mèo",
+    "id": "w:cat",
+    "asset": "cat.png"
+  },
+  "bird": {
+    "word": "bird",
+    "vi": "chim",
+    "id": "w:bird",
+    "asset": "bird.png"
+  },
+  "horse": {
+    "word": "horse",
+    "vi": "ngựa",
+    "id": "w:horse",
+    "asset": "horse.png"
+  },
+  "cow": {
+    "word": "cow",
+    "vi": "bò",
+    "id": "w:cow",
+    "asset": "cow.png"
+  },
+  "sheep": {
+    "word": "sheep",
+    "vi": "cừu",
+    "id": "w:sheep",
+    "asset": "sheep.png"
+  },
+  "pig": {
+    "word": "pig",
+    "vi": "heo",
+    "id": "w:pig",
+    "asset": "pig.png"
+  },
+  "rabbit": {
+    "word": "rabbit",
+    "vi": "thỏ",
+    "id": "w:rabbit",
+    "asset": "rabbit.png"
+  },
+  "elephant": {
+    "word": "elephant",
+    "vi": "voi",
+    "id": "w:elephant",
+    "asset": "elephant.png"
+  },
+  "lion": {
+    "word": "lion",
+    "vi": "sư tử",
+    "id": "w:lion",
+    "asset": "lion.png"
+  },
+  "tiger": {
+    "word": "tiger",
+    "vi": "hổ",
+    "id": "w:tiger",
+    "asset": "tiger.png"
+  },
+  "bear": {
+    "word": "bear",
+    "vi": "gấu",
+    "id": "w:bear",
+    "asset": "bear.png"
+  },
+  "monkey": {
+    "word": "monkey",
+    "vi": "khỉ",
+    "id": "w:monkey",
+    "asset": "monkey.png"
+  },
+  "snake": {
+    "word": "snake",
+    "vi": "rắn",
+    "id": "w:snake",
+    "asset": "snake.png"
+  },
+  "frog": {
+    "word": "frog",
+    "vi": "con ếch",
+    "id": "w:frog",
+    "asset": "frog.png"
+  },
+  "butterfly": {
+    "word": "butterfly",
+    "vi": "bướm",
+    "id": "w:butterfly",
+    "asset": "butterfly.png"
+  },
+  "bee": {
+    "word": "bee",
+    "vi": "ong",
+    "id": "w:bee",
+    "asset": "bee.png"
+  },
+  "spider": {
+    "word": "spider",
+    "vi": "nhện",
+    "id": "w:spider",
+    "asset": "spider.png"
+  },
+  "duck": {
+    "word": "duck",
+    "vi": "vịt",
+    "id": "w:duck",
+    "asset": "duck.png"
+  },
+  "whale": {
+    "word": "whale",
+    "vi": "cá voi",
+    "id": "w:whale",
+    "asset": "whale.png"
+  },
+  "dolphin": {
+    "word": "dolphin",
+    "vi": "cá heo",
+    "id": "w:dolphin",
+    "asset": "dolphin.png"
+  },
+  "bus": {
+    "word": "bus",
+    "vi": "xe buýt",
+    "id": "w:bus",
+    "asset": "bus.png"
+  },
+  "car": {
+    "word": "car",
+    "vi": "ô tô",
+    "id": "w:car",
+    "asset": "car.png"
+  },
+  "train": {
+    "word": "train",
+    "vi": "tàu hỏa",
+    "id": "w:train",
+    "asset": "train.png"
+  },
+  "plane": {
+    "word": "plane",
+    "vi": "máy bay",
+    "id": "w:plane",
+    "asset": "plane.png"
+  },
+  "bicycle": {
+    "word": "bicycle",
+    "vi": "xe đạp",
+    "id": "w:bicycle",
+    "asset": "bicycle.png"
+  },
+  "motorcycle": {
+    "word": "motorcycle",
+    "vi": "xe máy",
+    "id": "w:motorcycle",
+    "asset": "motorcycle.png"
+  },
+  "ship": {
+    "word": "ship",
+    "vi": "tàu thủy",
+    "id": "w:ship",
+    "asset": "ship.png"
+  },
+  "truck": {
+    "word": "truck",
+    "vi": "xe tải",
+    "id": "w:truck",
+    "asset": "truck.png"
+  },
+  "ambulance": {
+    "word": "ambulance",
+    "vi": "xe cứu thương",
+    "id": "w:ambulance",
+    "asset": "ambulance.png"
+  },
+  "taxi": {
+    "word": "taxi",
+    "vi": "xe taxi",
+    "id": "w:taxi",
+    "asset": "taxi.png"
+  },
+  "helicopter": {
+    "word": "helicopter",
+    "vi": "máy bay trực thăng",
+    "id": "w:helicopter",
+    "asset": "helicopter.png"
+  },
+  "book": {
+    "word": "book",
+    "vi": "sách",
+    "id": "w:book",
+    "asset": "book.png"
+  },
+  "pen": {
+    "word": "pen",
+    "vi": "bút mực",
+    "id": "w:pen",
+    "asset": "pen.png"
+  },
+  "pencil": {
+    "word": "pencil",
+    "vi": "bút chì",
+    "id": "w:pencil",
+    "asset": "pencil.png"
+  },
+  "notebook": {
+    "word": "notebook",
+    "vi": "vở",
+    "id": "w:notebook",
+    "asset": "notebook.png"
+  },
+  "chair": {
+    "word": "chair",
+    "vi": "ghế",
+    "id": "w:chair",
+    "asset": "chair.png"
+  },
+  "bed": {
+    "word": "bed",
+    "vi": "giường",
+    "id": "w:bed",
+    "asset": "bed.png"
+  },
+  "door": {
+    "word": "door",
+    "vi": "cửa",
+    "id": "w:door",
+    "asset": "door.png"
+  },
+  "window": {
+    "word": "window",
+    "vi": "cửa sổ",
+    "id": "w:window",
+    "asset": "window.png"
+  },
+  "house": {
+    "word": "house",
+    "vi": "nhà",
+    "id": "w:house",
+    "asset": "house.png"
+  },
+  "key": {
+    "word": "key",
+    "vi": "chìa khóa",
+    "id": "w:key",
+    "asset": "key.png"
+  },
+  "clock": {
+    "word": "clock",
+    "vi": "đồng hồ",
+    "id": "w:clock",
+    "asset": "clock.png"
+  },
+  "watch": {
+    "word": "watch",
+    "vi": "đồng hồ đeo tay",
+    "id": "w:watch",
+    "asset": "watch.png"
+  },
+  "phone": {
+    "word": "phone",
+    "vi": "điện thoại",
+    "id": "w:phone",
+    "asset": "phone.png"
+  },
+  "camera": {
+    "word": "camera",
+    "vi": "máy ảnh",
+    "id": "w:camera",
+    "asset": "camera.png"
+  },
+  "computer": {
+    "word": "computer",
+    "vi": "máy tính",
+    "id": "w:computer",
+    "asset": "computer.png"
+  },
+  "laptop": {
+    "word": "laptop",
+    "vi": "máy tính xách tay",
+    "id": "w:laptop",
+    "asset": "laptop.png"
+  },
+  "television": {
+    "word": "television",
+    "vi": "tivi",
+    "id": "w:television",
+    "asset": "television.png"
+  },
+  "umbrella": {
+    "word": "umbrella",
+    "vi": "cái ô",
+    "id": "w:umbrella",
+    "asset": "umbrella.png"
+  },
+  "shoe": {
+    "word": "shoe",
+    "vi": "giày",
+    "id": "w:shoe",
+    "asset": "shoe.png"
+  },
+  "sock": {
+    "word": "sock",
+    "vi": "tất",
+    "id": "w:sock",
+    "asset": "sock.png"
+  },
+  "shirt": {
+    "word": "shirt",
+    "vi": "áo sơ mi",
+    "id": "w:shirt",
+    "asset": "shirt.png"
+  },
+  "dress": {
+    "word": "dress",
+    "vi": "váy",
+    "id": "w:dress",
+    "asset": "dress.png"
+  },
+  "coat": {
+    "word": "coat",
+    "vi": "áo khoác",
+    "id": "w:coat",
+    "asset": "coat.png"
+  },
+  "jeans": {
+    "word": "jeans",
+    "vi": "quần bò",
+    "id": "w:jeans",
+    "asset": "jeans.png"
+  },
+  "bag": {
+    "word": "bag",
+    "vi": "túi",
+    "id": "w:bag",
+    "asset": "bag.png"
+  },
+  "spoon": {
+    "word": "spoon",
+    "vi": "thìa",
+    "id": "w:spoon",
+    "asset": "spoon.png"
+  },
+  "knife": {
+    "word": "knife",
+    "vi": "dao",
+    "id": "w:knife",
+    "asset": "knife.png"
+  },
+  "bowl": {
+    "word": "bowl",
+    "vi": "cái tô",
+    "id": "w:bowl",
+    "asset": "bowl.png"
+  },
+  "basketball": {
+    "word": "basketball",
+    "vi": "bóng rổ",
+    "id": "w:basketball",
+    "asset": "basketball.png"
+  },
+  "guitar": {
+    "word": "guitar",
+    "vi": "đàn ghi-ta",
+    "id": "w:guitar",
+    "asset": "guitar.png"
+  },
+  "piano": {
+    "word": "piano",
+    "vi": "đàn piano",
+    "id": "w:piano",
+    "asset": "piano.png"
+  },
+  "drum": {
+    "word": "drum",
+    "vi": "trống",
+    "id": "w:drum",
+    "asset": "drum.png"
+  },
+  "flower": {
+    "word": "flower",
+    "vi": "hoa",
+    "id": "w:flower",
+    "asset": "flower.png"
+  },
+  "tree": {
+    "word": "tree",
+    "vi": "cây",
+    "id": "w:tree",
+    "asset": "tree.png"
+  },
+  "sun": {
+    "word": "sun",
+    "vi": "mặt trời",
+    "id": "w:sun",
+    "asset": "sun.png"
+  },
+  "moon": {
+    "word": "moon",
+    "vi": "mặt trăng",
+    "id": "w:moon",
+    "asset": "moon.png"
+  },
+  "star": {
+    "word": "star",
+    "vi": "ngôi sao",
+    "id": "w:star",
+    "asset": "star.png"
+  },
+  "cloud": {
+    "word": "cloud",
+    "vi": "đám mây",
+    "id": "w:cloud",
+    "asset": "cloud.png"
+  },
+  "rain": {
+    "word": "rain",
+    "vi": "mưa",
+    "id": "w:rain",
+    "asset": "rain.png"
+  },
+  "snow": {
+    "word": "snow",
+    "vi": "tuyết",
+    "id": "w:snow",
+    "asset": "snow.png"
+  },
+  "mountain": {
+    "word": "mountain",
+    "vi": "núi",
+    "id": "w:mountain",
+    "asset": "mountain.png"
+  },
+  "beach": {
+    "word": "beach",
+    "vi": "bãi biển",
+    "id": "w:beach",
+    "asset": "beach.png"
+  },
+  "island": {
+    "word": "island",
+    "vi": "đảo",
+    "id": "w:island",
+    "asset": "island.png"
+  },
+  "bridge": {
+    "word": "bridge",
+    "vi": "cầu",
+    "id": "w:bridge",
+    "asset": "bridge.png"
+  },
+  "map": {
+    "word": "map",
+    "vi": "bản đồ",
+    "id": "w:map",
+    "asset": "map.png"
+  },
+  "hospital": {
+    "word": "hospital",
+    "vi": "bệnh viện",
+    "id": "w:hospital",
+    "asset": "hospital.png"
+  },
+  "gift": {
+    "word": "gift",
+    "vi": "quà",
+    "id": "w:gift",
+    "asset": "gift.png"
+  },
+  "bank": {
+    "word": "bank",
+    "vi": "ngân hàng",
+    "id": "w:bank",
+    "asset": "bank.png"
+  },
+  "bill": {
+    "word": "bill",
+    "vi": "hóa đơn",
+    "id": "w:bill",
+    "asset": "bill.png"
+  },
+  "boat": {
+    "word": "boat",
+    "vi": "thuyền",
+    "id": "w:boat",
+    "asset": "boat.png"
+  },
+  "boot": {
+    "word": "boot",
+    "vi": "giày bốt",
+    "id": "w:boot",
+    "asset": "boot.png"
+  },
+  "box": {
+    "word": "box",
+    "vi": "hộp",
+    "id": "w:box",
+    "asset": "box.png"
+  },
+  "butter": {
+    "word": "butter",
+    "vi": "bơ",
+    "id": "w:butter",
+    "asset": "butter.png"
+  },
+  "card": {
+    "word": "card",
+    "vi": "thẻ",
+    "id": "w:card",
+    "asset": "card.png"
+  },
+  "cash": {
+    "word": "cash",
+    "vi": "tiền mặt",
+    "id": "w:cash",
+    "asset": "cash.png"
+  },
+  "chart": {
+    "word": "chart",
+    "vi": "biểu đồ",
+    "id": "w:chart",
+    "asset": "chart.png"
+  },
+  "chef": {
+    "word": "chef",
+    "vi": "đầu bếp",
+    "id": "w:chef",
+    "asset": "chef.png"
+  },
+  "chocolate": {
+    "word": "chocolate",
+    "vi": "sô-cô-la",
+    "id": "w:chocolate",
+    "asset": "chocolate.png"
+  },
+  "coin": {
+    "word": "coin",
+    "vi": "đồng xu",
+    "id": "w:coin",
+    "asset": "coin.png"
+  },
+  "dictionary": {
+    "word": "dictionary",
+    "vi": "từ điển",
+    "id": "w:dictionary",
+    "asset": "dictionary.png"
+  },
+  "doctor": {
+    "word": "doctor",
+    "vi": "bác sĩ",
+    "id": "w:doctor",
+    "asset": "doctor.png"
+  },
+  "ear": {
+    "word": "ear",
+    "vi": "tai",
+    "id": "w:ear",
+    "asset": "ear.png"
+  },
+  "earth": {
+    "word": "earth",
+    "vi": "trái đất",
+    "id": "w:earth",
+    "asset": "earth.png"
+  },
+  "euro": {
+    "word": "euro",
+    "vi": "euro",
+    "id": "w:euro",
+    "asset": "euro.png"
+  },
+  "eye": {
+    "word": "eye",
+    "vi": "mắt",
+    "id": "w:eye",
+    "asset": "eye.png"
+  },
+  "farmer": {
+    "word": "farmer",
+    "vi": "nông dân",
+    "id": "w:farmer",
+    "asset": "farmer.png"
+  },
+  "fire": {
+    "word": "fire",
+    "vi": "lửa",
+    "id": "w:fire",
+    "asset": "fire.png"
+  },
+  "foot": {
+    "word": "foot",
+    "vi": "bàn chân",
+    "id": "w:foot",
+    "asset": "foot.png"
+  },
+  "hand": {
+    "word": "hand",
+    "vi": "bàn tay",
+    "id": "w:hand",
+    "asset": "hand.png"
+  },
+  "hat": {
+    "word": "hat",
+    "vi": "mũ",
+    "id": "w:hat",
+    "asset": "hat.png"
+  },
+  "heart": {
+    "word": "heart",
+    "vi": "tim",
+    "id": "w:heart",
+    "asset": "heart.png"
+  },
+  "hotel": {
+    "word": "hotel",
+    "vi": "khách sạn",
+    "id": "w:hotel",
+    "asset": "hotel.png"
+  },
+  "ice": {
+    "word": "ice",
+    "vi": "băng",
+    "id": "w:ice",
+    "asset": "ice.png"
+  },
+  "ice cream": {
+    "word": "ice cream",
+    "vi": "kem",
+    "id": "w:ice cream",
+    "asset": "ice-cream.png"
+  },
+  "juice": {
+    "word": "juice",
+    "vi": "nước ép",
+    "id": "w:juice",
+    "asset": "juice.png"
+  },
+  "leg": {
+    "word": "leg",
+    "vi": "chân",
+    "id": "w:leg",
+    "asset": "leg.png"
+  },
+  "meat": {
+    "word": "meat",
+    "vi": "thịt",
+    "id": "w:meat",
+    "asset": "meat.png"
+  },
+  "medicine": {
+    "word": "medicine",
+    "vi": "thuốc",
+    "id": "w:medicine",
+    "asset": "medicine.png"
+  },
+  "mirror": {
+    "word": "mirror",
+    "vi": "gương",
+    "id": "w:mirror",
+    "asset": "mirror.png"
+  },
+  "mouse": {
+    "word": "mouse",
+    "vi": "chuột",
+    "id": "w:mouse",
+    "asset": "mouse.png"
+  },
+  "mouth": {
+    "word": "mouth",
+    "vi": "miệng",
+    "id": "w:mouth",
+    "asset": "mouth.png"
+  },
+  "newspaper": {
+    "word": "newspaper",
+    "vi": "báo",
+    "id": "w:newspaper",
+    "asset": "newspaper.png"
+  },
+  "nose": {
+    "word": "nose",
+    "vi": "mũi",
+    "id": "w:nose",
+    "asset": "nose.png"
+  },
+  "paper": {
+    "word": "paper",
+    "vi": "giấy",
+    "id": "w:paper",
+    "asset": "paper.png"
+  },
+  "picture": {
+    "word": "picture",
+    "vi": "bức tranh",
+    "id": "w:picture",
+    "asset": "picture.png"
+  },
+  "radio": {
+    "word": "radio",
+    "vi": "radio",
+    "id": "w:radio",
+    "asset": "radio.png"
+  },
+  "road": {
+    "word": "road",
+    "vi": "đường phố",
+    "id": "w:road",
+    "asset": "road.png"
+  },
+  "salad": {
+    "word": "salad",
+    "vi": "món salad",
+    "id": "w:salad",
+    "asset": "salad.png"
+  },
+  "salt": {
+    "word": "salt",
+    "vi": "muối",
+    "id": "w:salt",
+    "asset": "salt.png"
+  },
+  "school": {
+    "word": "school",
+    "vi": "trường học",
+    "id": "w:school",
+    "asset": "school.png"
+  },
+  "sea": {
+    "word": "sea",
+    "vi": "biển",
+    "id": "w:sea",
+    "asset": "sea.png"
+  },
+  "shop": {
+    "word": "shop",
+    "vi": "cửa hàng",
+    "id": "w:shop",
+    "asset": "shop.png"
+  },
+  "shower": {
+    "word": "shower",
+    "vi": "tắm vòi sen",
+    "id": "w:shower",
+    "asset": "shower.png"
+  },
+  "soup": {
+    "word": "soup",
+    "vi": "súp",
+    "id": "w:soup",
+    "asset": "soup.png"
+  },
+  "station": {
+    "word": "station",
+    "vi": "nhà ga",
+    "id": "w:station",
+    "asset": "station.png"
+  },
+  "ticket": {
+    "word": "ticket",
+    "vi": "vé",
+    "id": "w:ticket",
+    "asset": "ticket.png"
+  },
+  "toilet": {
+    "word": "toilet",
+    "vi": "bồn cầu",
+    "id": "w:toilet",
+    "asset": "toilet.png"
+  },
+  "tooth": {
+    "word": "tooth",
+    "vi": "răng",
+    "id": "w:tooth",
+    "asset": "tooth.png"
+  },
+  "wall": {
+    "word": "wall",
+    "vi": "tường",
+    "id": "w:wall",
+    "asset": "wall.png"
+  },
+  "wine": {
+    "word": "wine",
+    "vi": "rượu vang",
+    "id": "w:wine",
+    "asset": "wine.png"
+  },
+  "bean": {
+    "word": "bean",
+    "vi": "đậu",
+    "id": "w:bean",
+    "asset": "bean.png"
+  },
+  "biscuit": {
+    "word": "biscuit",
+    "vi": "bánh quy",
+    "id": "w:biscuit",
+    "asset": "biscuit.png"
+  },
+  "blood": {
+    "word": "blood",
+    "vi": "máu",
+    "id": "w:blood",
+    "asset": "blood.png"
+  },
+  "bone": {
+    "word": "bone",
+    "vi": "xương",
+    "id": "w:bone",
+    "asset": "bone.png"
+  },
+  "brain": {
+    "word": "brain",
+    "vi": "não",
+    "id": "w:brain",
+    "asset": "brain.png"
+  },
+  "castle": {
+    "word": "castle",
+    "vi": "lâu đài",
+    "id": "w:castle",
+    "asset": "castle.png"
+  },
+  "church": {
+    "word": "church",
+    "vi": "nhà thờ",
+    "id": "w:church",
+    "asset": "church.png"
+  },
+  "circle": {
+    "word": "circle",
+    "vi": "hình tròn",
+    "id": "w:circle",
+    "asset": "circle.png"
+  },
+  "city": {
+    "word": "city",
+    "vi": "thành phố",
+    "id": "w:city",
+    "asset": "city.png"
+  },
+  "desert": {
+    "word": "desert",
+    "vi": "sa mạc",
+    "id": "w:desert",
+    "asset": "desert.png"
+  },
+  "detective": {
+    "word": "detective",
+    "vi": "thám tử",
+    "id": "w:detective",
+    "asset": "detective.png"
+  },
+  "email": {
+    "word": "email",
+    "vi": "thư điện tử",
+    "id": "w:email",
+    "asset": "email.png"
+  },
+  "factory": {
+    "word": "factory",
+    "vi": "nhà máy",
+    "id": "w:factory",
+    "asset": "factory.png"
+  },
+  "fly": {
+    "word": "fly",
+    "vi": "ruồi",
+    "id": "w:fly",
+    "asset": "fly.png"
+  },
+  "keyboard": {
+    "word": "keyboard",
+    "vi": "bàn phím",
+    "id": "w:keyboard",
+    "asset": "keyboard.png"
+  },
+  "letter": {
+    "word": "letter",
+    "vi": "lá thư",
+    "id": "w:letter",
+    "asset": "letter.png"
+  },
+  "lock": {
+    "word": "lock",
+    "vi": "ổ khóa",
+    "id": "w:lock",
+    "asset": "lock.png"
+  },
+  "planet": {
+    "word": "planet",
+    "vi": "hành tinh",
+    "id": "w:planet",
+    "asset": "planet.png"
+  },
+  "printer": {
+    "word": "printer",
+    "vi": "máy in",
+    "id": "w:printer",
+    "asset": "printer.png"
+  },
+  "ring": {
+    "word": "ring",
+    "vi": "nhẫn",
+    "id": "w:ring",
+    "asset": "ring.png"
+  },
+  "robot": {
+    "word": "robot",
+    "vi": "rô-bốt",
+    "id": "w:robot",
+    "asset": "robot.png"
+  },
+  "rock": {
+    "word": "rock",
+    "vi": "đá",
+    "id": "w:rock",
+    "asset": "rock.png"
+  },
+  "soap": {
+    "word": "soap",
+    "vi": "xà phòng",
+    "id": "w:soap",
+    "asset": "soap.png"
+  },
+  "speaker": {
+    "word": "speaker",
+    "vi": "loa",
+    "id": "w:speaker",
+    "asset": "speaker.png"
+  },
+  "storm": {
+    "word": "storm",
+    "vi": "cơn bão",
+    "id": "w:storm",
+    "asset": "storm.png"
+  },
+  "tower": {
+    "word": "tower",
+    "vi": "tháp",
+    "id": "w:tower",
+    "asset": "tower.png"
+  },
+  "wheel": {
+    "word": "wheel",
+    "vi": "bánh xe",
+    "id": "w:wheel",
+    "asset": "wheel.png"
+  },
+  "wood": {
+    "word": "wood",
+    "vi": "gỗ",
+    "id": "w:wood",
+    "asset": "wood.png"
+  },
+  "sugar": {
+    "word": "sugar",
+    "vi": "đường",
+    "id": "w:sugar",
+    "asset": "sugar.png"
+  },
+  "bottle": {
+    "word": "bottle",
+    "vi": "chai",
+    "id": "w:bottle",
+    "asset": "bottle.png"
+  },
+  "cup": {
+    "word": "cup",
+    "vi": "cốc",
+    "id": "w:cup",
+    "asset": "cup.png"
+  },
+  "ball": {
+    "word": "ball",
+    "vi": "quả bóng",
+    "id": "w:ball",
+    "asset": "ball.png"
+  },
+  "desk": {
+    "word": "desk",
+    "vi": "bàn học",
+    "id": "w:desk",
+    "asset": "desk.png"
+  },
+  "dish": {
+    "word": "dish",
+    "vi": "đĩa",
+    "id": "w:dish",
+    "asset": "dish.png"
+  },
+  "plate": {
+    "word": "plate",
+    "vi": "đĩa",
+    "id": "w:plate",
+    "asset": "plate.png"
+  },
+  "fork": {
+    "word": "fork",
+    "vi": "nĩa",
+    "id": "w:fork",
+    "asset": "fork.png"
+  },
+  "towel": {
+    "word": "towel",
+    "vi": "khăn tắm",
+    "id": "w:towel",
+    "asset": "towel.png"
+  },
+  "glove": {
+    "word": "glove",
+    "vi": "găng tay",
+    "id": "w:glove",
+    "asset": "glove.png"
+  },
+  "belt": {
+    "word": "belt",
+    "vi": "thắt lưng",
+    "id": "w:belt",
+    "asset": "belt.png"
+  },
+  "cap": {
+    "word": "cap",
+    "vi": "mũ lưỡi trai",
+    "id": "w:cap",
+    "asset": "cap.png"
+  },
+  "wallet": {
+    "word": "wallet",
+    "vi": "ví",
+    "id": "w:wallet",
+    "asset": "wallet.png"
+  },
+  "helmet": {
+    "word": "helmet",
+    "vi": "mũ bảo hiểm",
+    "id": "w:helmet",
+    "asset": "helmet.png"
+  },
+  "ladder": {
+    "word": "ladder",
+    "vi": "cái thang",
+    "id": "w:ladder",
+    "asset": "ladder.png"
+  },
+  "envelope": {
+    "word": "envelope",
+    "vi": "bì thư",
+    "id": "w:envelope",
+    "asset": "envelope.png"
+  },
+  "candle": {
+    "word": "candle",
+    "vi": "nến",
+    "id": "w:candle",
+    "asset": "candle.png"
+  },
+  "button": {
+    "word": "button",
+    "vi": "cúc áo",
+    "id": "w:button",
+    "asset": "button.png"
+  },
+  "dollar": {
+    "word": "dollar",
+    "vi": "đô la",
+    "id": "w:dollar",
+    "asset": "dollar.png"
+  },
+  "building": {
+    "word": "building",
+    "vi": "tòa nhà",
+    "id": "w:building",
+    "asset": "building.png"
+  },
+  "bedroom": {
+    "word": "bedroom",
+    "vi": "phòng ngủ",
+    "id": "w:bedroom",
+    "asset": "bedroom.png"
+  },
+  "bathroom": {
+    "word": "bathroom",
+    "vi": "phòng tắm",
+    "id": "w:bathroom",
+    "asset": "bathroom.png"
+  },
+  "breakfast": {
+    "word": "breakfast",
+    "vi": "bữa sáng",
+    "id": "w:breakfast",
+    "asset": "breakfast.png"
+  },
+  "airport": {
+    "word": "airport",
+    "vi": "sân bay",
+    "id": "w:airport",
+    "asset": "airport.png"
+  },
+  "brush": {
+    "word": "brush",
+    "vi": "chải",
+    "id": "w:brush",
+    "asset": "brush.png"
+  },
+  "century": {
+    "word": "century",
+    "vi": "thế kỷ",
+    "id": "w:century",
+    "asset": "century.png"
+  },
+  "create": {
+    "word": "create",
+    "vi": "tạo",
+    "id": "w:create",
+    "asset": "create.png"
+  },
+  "consume": {
+    "word": "consume",
+    "vi": "tiêu thụ",
+    "id": "w:consume",
+    "asset": "consume.png"
+  },
+  "athlete": {
+    "word": "athlete",
+    "vi": "vận động viên",
+    "id": "w:athlete",
+    "asset": "athlete.png"
+  },
+  "add": {
+    "word": "add",
+    "vi": "thêm",
+    "id": "w:add",
+    "asset": "add.png"
+  },
+  "afternoon": {
+    "word": "afternoon",
+    "vi": "buổi chiều",
+    "id": "w:afternoon",
+    "asset": "afternoon.png"
+  },
+  "address": {
+    "word": "address",
+    "vi": "địa chỉ",
+    "id": "w:address",
+    "asset": "address.png"
+  },
+  "age": {
+    "word": "age",
+    "vi": "tuổi",
+    "id": "w:age",
+    "asset": "age.png"
+  },
+  "agree": {
+    "word": "agree",
+    "vi": "đồng ý",
+    "id": "w:agree",
+    "asset": "agree.png"
+  },
+  "wash": {
+    "word": "wash",
+    "vi": "rửa",
+    "id": "w:wash",
+    "asset": "wash.png"
+  },
+  "afraid": {
+    "word": "afraid",
+    "vi": "sợ hãi",
+    "id": "w:afraid",
+    "asset": "afraid.png"
+  },
+  "smile": {
+    "word": "smile",
+    "vi": "mỉm cười",
+    "id": "w:smile",
+    "asset": "smile.png"
+  },
+  "cry": {
+    "word": "cry",
+    "vi": "khóc",
+    "id": "w:cry",
+    "asset": "cry.png"
+  },
+  "laugh": {
+    "word": "laugh",
+    "vi": "cười",
+    "id": "w:laugh",
+    "asset": "laugh.png"
+  },
+  "carry": {
+    "word": "carry",
+    "vi": "mang",
+    "id": "w:carry",
+    "asset": "carry.png"
+  },
+  "open": {
+    "word": "open",
+    "vi": "mở",
+    "id": "w:open",
+    "asset": "open.png"
+  },
+  "close": {
+    "word": "close",
+    "vi": "đóng",
+    "id": "w:close",
+    "asset": "close.png"
+  },
+  "run": {
+    "word": "run",
+    "vi": "chạy",
+    "id": "w:run",
+    "asset": "run.png"
+  },
+  "sleep": {
+    "word": "sleep",
+    "vi": "ngủ",
+    "id": "w:sleep",
+    "asset": "sleep.png"
+  },
+  "walk": {
+    "word": "walk",
+    "vi": "đi bộ",
+    "id": "w:walk",
+    "asset": "walk.png"
+  },
+  "swim": {
+    "word": "swim",
+    "vi": "bơi",
+    "id": "w:swim",
+    "asset": "swim.png"
+  },
+  "sing": {
+    "word": "sing",
+    "vi": "hát",
+    "id": "w:sing",
+    "asset": "sing.png"
+  },
+  "drive": {
+    "word": "drive",
+    "vi": "lái xe",
+    "id": "w:drive",
+    "asset": "drive.png"
+  },
+  "eat": {
+    "word": "eat",
+    "vi": "ăn",
+    "id": "w:eat",
+    "asset": "eat.png"
+  },
+  "dance": {
+    "word": "dance",
+    "vi": "nhảy",
+    "id": "w:dance",
+    "asset": "dance.png"
+  }
+}

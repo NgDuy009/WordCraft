@@ -1,0 +1,794 @@
+{
+  "tea": {
+    "sense": "trà",
+    "level": "A1",
+    "scene": "Ở quán nước",
+    "icons": [
+      "☕",
+      "🧊"
+    ],
+    "sentence": "Can I have an iced tea, please?",
+    "vi": "Cho mình một ly trà đá được không?"
+  },
+  "bag": {
+    "sense": "túi",
+    "level": "A1",
+    "scene": "Trước khi ra ngoài",
+    "icons": [
+      "🎒",
+      "🚪"
+    ],
+    "sentence": "My bag is by the door.",
+    "vi": "Túi của tôi ở cạnh cửa."
+  },
+  "seat": {
+    "sense": "chỗ ngồi",
+    "level": "A1",
+    "scene": "Trên xe buýt",
+    "icons": [
+      "🚌",
+      "💺"
+    ],
+    "sentence": "Is this seat free?",
+    "vi": "Chỗ này còn trống không?"
+  },
+  "ticket": {
+    "sense": "vé",
+    "level": "A1",
+    "scene": "Ở nhà ga",
+    "icons": [
+      "🚉",
+      "🎫"
+    ],
+    "sentence": "One ticket to the city, please.",
+    "vi": "Cho tôi một vé vào thành phố."
+  },
+  "cup": {
+    "sense": "cốc",
+    "level": "A1",
+    "scene": "Trong bếp",
+    "icons": [
+      "☕",
+      "🚰"
+    ],
+    "sentence": "This cup is clean.",
+    "vi": "Cái cốc này sạch rồi."
+  },
+  "salt": {
+    "sense": "muối",
+    "level": "A1",
+    "scene": "Trong bữa ăn",
+    "icons": [
+      "🧂",
+      "🍲"
+    ],
+    "sentence": "Please pass me the salt.",
+    "vi": "Làm ơn đưa cho mình lọ muối."
+  },
+  "breakfast": {
+    "sense": "bữa sáng",
+    "level": "A1",
+    "scene": "Bữa sáng",
+    "icons": [
+      "🍳",
+      "🕖"
+    ],
+    "sentence": "Breakfast is at seven.",
+    "vi": "Bữa sáng bắt đầu lúc bảy giờ."
+  },
+  "sister": {
+    "sense": "chị em gái",
+    "level": "A1",
+    "scene": "Giới thiệu gia đình",
+    "icons": [
+      "👭",
+      "🏡"
+    ],
+    "sentence": "This is my little sister.",
+    "vi": "Đây là em gái của tôi."
+  },
+  "clock": {
+    "sense": "đồng hồ",
+    "level": "A1",
+    "scene": "Ở nhà",
+    "icons": [
+      "🕰️",
+      "🛋️"
+    ],
+    "sentence": "The clock is on the wall.",
+    "vi": "Đồng hồ ở trên tường."
+  },
+  "bathroom": {
+    "sense": "phòng tắm",
+    "level": "A1",
+    "scene": "Đến nhà bạn",
+    "icons": [
+      "🚿",
+      "🚪"
+    ],
+    "sentence": "Where is the bathroom?",
+    "vi": "Phòng tắm ở đâu vậy?"
+  },
+  "jacket": {
+    "sense": "áo khoác",
+    "level": "A1",
+    "scene": "Trước khi đến lớp",
+    "icons": [
+      "🧥",
+      "🎒"
+    ],
+    "sentence": "Your jacket is on the chair.",
+    "vi": "Áo khoác của bạn ở trên ghế."
+  },
+  "sugar": {
+    "sense": "đường",
+    "level": "A1",
+    "scene": "Ở quán cà phê",
+    "icons": [
+      "☕",
+      "🥄"
+    ],
+    "sentence": "No sugar for me, please.",
+    "vi": "Cho tôi một ly không đường nhé."
+  },
+  "receipt": {
+    "sense": "hóa đơn",
+    "level": "A2",
+    "scene": "Ở quầy thu ngân",
+    "icons": [
+      "🧾",
+      "🛍️"
+    ],
+    "sentence": "Can I have a receipt for this shirt?",
+    "vi": "Cho tôi xin hóa đơn mua chiếc áo này được không?"
+  },
+  "corner": {
+    "sense": "góc",
+    "level": "A2",
+    "scene": "Hỏi đường",
+    "icons": [
+      "🚶",
+      "↪️"
+    ],
+    "sentence": "Turn left at the corner and you will see the bank.",
+    "vi": "Rẽ trái ở góc đường là bạn sẽ thấy ngân hàng."
+  },
+  "bottle": {
+    "sense": "chai",
+    "level": "A2",
+    "scene": "Chuẩn bị đi chơi",
+    "icons": [
+      "🧴",
+      "🎒"
+    ],
+    "sentence": "I put a bottle of water in your bag.",
+    "vi": "Mình đã để một chai nước vào túi của bạn."
+  },
+  "soup": {
+    "sense": "súp",
+    "level": "A2",
+    "scene": "Gọi món",
+    "icons": [
+      "🍲",
+      "🥕"
+    ],
+    "sentence": "Does the soup come with bread?",
+    "vi": "Món súp có kèm bánh mì không?"
+  },
+  "lunch": {
+    "sense": "bữa trưa",
+    "level": "A2",
+    "scene": "Hẹn bạn cùng ăn",
+    "icons": [
+      "🍱",
+      "🕧"
+    ],
+    "sentence": "Let's have lunch after class.",
+    "vi": "Tan học rồi mình đi ăn trưa nhé."
+  },
+  "station": {
+    "sense": "nhà ga",
+    "level": "A2",
+    "scene": "Đón người thân",
+    "icons": [
+      "🚉",
+      "👋"
+    ],
+    "sentence": "I can meet you outside the station.",
+    "vi": "Mình có thể gặp bạn ở bên ngoài nhà ga."
+  },
+  "shelf": {
+    "sense": "kệ",
+    "level": "A2",
+    "scene": "Ở siêu thị",
+    "icons": [
+      "🛒",
+      "🥛"
+    ],
+    "sentence": "The milk is on the bottom shelf.",
+    "vi": "Sữa ở trên kệ dưới cùng."
+  },
+  "weekend": {
+    "sense": "cuối tuần",
+    "level": "A2",
+    "scene": "Lên kế hoạch",
+    "icons": [
+      "📅",
+      "🚲"
+    ],
+    "sentence": "Are you free to go cycling this weekend?",
+    "vi": "Cuối tuần này bạn có rảnh đi đạp xe không?"
+  },
+  "appointment": {
+    "sense": "cuộc hẹn",
+    "level": "A2",
+    "scene": "Tại phòng khám",
+    "icons": [
+      "🗓️",
+      "🩺"
+    ],
+    "sentence": "I have an appointment at half past nine.",
+    "vi": "Tôi có lịch hẹn lúc chín giờ rưỡi."
+  },
+  "library": {
+    "sense": "thư viện",
+    "level": "A2",
+    "scene": "Sau giờ học",
+    "icons": [
+      "📚",
+      "🕔"
+    ],
+    "sentence": "The library closes at five on Fridays.",
+    "vi": "Thư viện đóng cửa lúc năm giờ vào các ngày thứ Sáu."
+  },
+  "towel": {
+    "sense": "khăn tắm",
+    "level": "A2",
+    "scene": "Ở khách sạn",
+    "icons": [
+      "🛁",
+      "🧺"
+    ],
+    "sentence": "Could you bring me a clean towel?",
+    "vi": "Bạn có thể mang cho tôi một chiếc khăn tắm sạch được không?"
+  },
+  "menu": {
+    "sense": "thực đơn",
+    "level": "A2",
+    "scene": "Ở quán ăn",
+    "icons": [
+      "📋",
+      "🍽️"
+    ],
+    "sentence": "Can we see the menu before we order?",
+    "vi": "Cho chúng tôi xem thực đơn trước khi gọi món được không?"
+  },
+  "queue": {
+    "sense": "hàng đợi",
+    "level": "B1",
+    "scene": "Xếp hàng",
+    "icons": [
+      "🧍",
+      "🎟️"
+    ],
+    "sentence": "Is this the queue for people who already have tickets?",
+    "vi": "Đây có phải là hàng dành cho người đã có vé không?"
+  },
+  "delay": {
+    "sense": "sự trì hoãn",
+    "level": "B1",
+    "scene": "Đi tàu",
+    "icons": [
+      "🚆",
+      "⏳"
+    ],
+    "sentence": "There was a delay, so I called home from the station.",
+    "vi": "Tàu bị trễ nên tôi gọi về nhà từ nhà ga."
+  },
+  "shift": {
+    "sense": "ca làm việc",
+    "level": "B1",
+    "scene": "Đổi ca làm",
+    "icons": [
+      "📅",
+      "🔄"
+    ],
+    "sentence": "Could you cover my shift on Friday evening?",
+    "vi": "Bạn làm thay ca tối thứ Sáu cho mình được không?"
+  },
+  "neighbour": {
+    "sense": "láng giềng",
+    "level": "B1",
+    "scene": "Nhờ người nhận hàng",
+    "icons": [
+      "📦",
+      "🏡"
+    ],
+    "sentence": "My neighbour took the package while I was out.",
+    "vi": "Hàng xóm đã nhận gói hàng giúp khi tôi đi vắng."
+  },
+  "route": {
+    "sense": "tuyến đường",
+    "level": "B1",
+    "scene": "Đi làm",
+    "icons": [
+      "🚌",
+      "🗺️"
+    ],
+    "sentence": "This bus takes a different route on Sundays.",
+    "vi": "Vào Chủ nhật, xe buýt này chạy theo tuyến khác."
+  },
+  "wallet": {
+    "sense": "ví",
+    "level": "B1",
+    "scene": "Tại quầy thất lạc",
+    "icons": [
+      "👛",
+      "🔎"
+    ],
+    "sentence": "I think I left my wallet on the last bus.",
+    "vi": "Tôi nghĩ mình đã để quên ví trên chuyến xe buýt cuối."
+  },
+  "invitation": {
+    "sense": "lời mời",
+    "level": "B1",
+    "scene": "Nhận lời mời",
+    "icons": [
+      "💌",
+      "🍽️"
+    ],
+    "sentence": "Thanks for the invitation. Can I bring something for dinner?",
+    "vi": "Cảm ơn bạn đã mời. Mình mang món gì đến ăn tối được nhỉ?"
+  },
+  "platform": {
+    "sense": "sân ga",
+    "level": "B1",
+    "scene": "Tìm chuyến tàu",
+    "icons": [
+      "🚉",
+      "🧳"
+    ],
+    "sentence": "Which platform does the next train leave from?",
+    "vi": "Chuyến tàu tiếp theo khởi hành từ sân ga nào?"
+  },
+  "deliver": {
+    "sense": "giao",
+    "level": "B1",
+    "scene": "Đặt hàng tại nhà",
+    "icons": [
+      "📦",
+      "🏠"
+    ],
+    "sentence": "Could you deliver the box after I get home from work?",
+    "vi": "Bạn có thể giao thùng hàng sau khi tôi đi làm về không?"
+  },
+  "change": {
+    "sense": "sự thay đổi",
+    "level": "B1",
+    "scene": "Đổi kế hoạch",
+    "icons": [
+      "📆",
+      "☔"
+    ],
+    "sentence": "There has been a change of plan because of the rain.",
+    "vi": "Vì trời mưa nên kế hoạch đã thay đổi."
+  },
+  "plate": {
+    "sense": "đĩa",
+    "level": "B1",
+    "scene": "Dọn bàn ăn",
+    "icons": [
+      "🍽️",
+      "🫧"
+    ],
+    "sentence": "Leave your plate here and I'll wash it with the others.",
+    "vi": "Bạn cứ để đĩa ở đây, mình sẽ rửa cùng mấy cái còn lại."
+  },
+  "kitchen": {
+    "sense": "bếp",
+    "level": "B1",
+    "scene": "Chia việc nhà",
+    "icons": [
+      "🍳",
+      "🧽"
+    ],
+    "sentence": "If you cook tonight, I'll clean the kitchen afterwards.",
+    "vi": "Nếu tối nay bạn nấu thì ăn xong mình sẽ dọn bếp."
+  },
+  "replacement": {
+    "sense": "sự thay thế",
+    "level": "B2",
+    "scene": "Đổi hàng",
+    "icons": [
+      "📦",
+      "🔄"
+    ],
+    "sentence": "I'd prefer a replacement if you still have the same model in stock.",
+    "vi": "Nếu cửa hàng vẫn còn mẫu đó thì tôi muốn đổi lấy một chiếc khác."
+  },
+  "cancel": {
+    "sense": "hủy",
+    "level": "B2",
+    "scene": "Đổi lịch khám",
+    "icons": [
+      "📅",
+      "📞"
+    ],
+    "sentence": "If a morning slot opens up, could you cancel my afternoon appointment and move me to that slot?",
+    "vi": "Nếu có khung giờ sáng còn trống, bạn hủy lịch hẹn buổi chiều và chuyển tôi sang giờ đó được không?"
+  },
+  "charge": {
+    "sense": "phí",
+    "level": "B2",
+    "scene": "Kiểm tra hóa đơn",
+    "icons": [
+      "🧾",
+      "🔍"
+    ],
+    "sentence": "I wasn't told there would be an extra charge for delivery.",
+    "vi": "Tôi chưa được báo là sẽ có thêm phí giao hàng."
+  },
+  "subscription": {
+    "sense": "thuê bao",
+    "level": "B2",
+    "scene": "Quản lý tài khoản",
+    "icons": [
+      "📱",
+      "🔁"
+    ],
+    "sentence": "My subscription renewed before I had a chance to change the settings.",
+    "vi": "Gói thuê bao đã tự gia hạn trước khi tôi kịp đổi cài đặt."
+  },
+  "rent": {
+    "sense": "tiền thuê nhà",
+    "level": "B2",
+    "scene": "Thuê phòng",
+    "icons": [
+      "🏠",
+      "💵"
+    ],
+    "sentence": "Does the rent include electricity, or is that billed separately?",
+    "vi": "Tiền thuê nhà đã bao gồm tiền điện chưa hay tiền điện được tính riêng?"
+  },
+  "schedule": {
+    "sense": "lịch trình",
+    "level": "B2",
+    "scene": "Sắp xếp lịch",
+    "icons": [
+      "📆",
+      "🤝"
+    ],
+    "sentence": "I can fit the meeting into my schedule as long as we finish by noon.",
+    "vi": "Tôi có thể thu xếp dự họp miễn là chúng ta kết thúc trước hoặc đúng mười hai giờ trưa."
+  },
+  "delivery": {
+    "sense": "sự giao hàng",
+    "level": "B2",
+    "scene": "Theo dõi đơn hàng",
+    "icons": [
+      "🚚",
+      "📦"
+    ],
+    "sentence": "The shop offered free delivery to make up for the missing item.",
+    "vi": "Cửa hàng đề nghị giao hàng miễn phí để bù cho món đồ còn thiếu."
+  },
+  "deadline": {
+    "sense": "hạn chót",
+    "level": "B2",
+    "scene": "Xin thêm thời gian",
+    "icons": [
+      "💻",
+      "⏳"
+    ],
+    "sentence": "Would it be possible to extend the deadline until the missing files arrive?",
+    "vi": "Liệu có thể lùi hạn chót đến khi nhận được các tệp còn thiếu không?"
+  },
+  "agreement": {
+    "sense": "thỏa thuận",
+    "level": "B2",
+    "scene": "Chia tiền với bạn cùng nhà",
+    "icons": [
+      "🤝",
+      "💡"
+    ],
+    "sentence": "We reached an agreement about how to split the electricity bill.",
+    "vi": "Chúng tôi đã thống nhất cách chia tiền điện."
+  },
+  "landlord": {
+    "sense": "chủ nhà",
+    "level": "B2",
+    "scene": "Báo hỏng thiết bị",
+    "icons": [
+      "🏡",
+      "🔧"
+    ],
+    "sentence": "I've asked the landlord to fix the leak before it damages the floor.",
+    "vi": "Tôi đã nhờ chủ nhà sửa chỗ rò nước trước khi sàn nhà bị hỏng."
+  },
+  "complaint": {
+    "sense": "lời phàn nàn",
+    "level": "B2",
+    "scene": "Chăm sóc khách hàng",
+    "icons": [
+      "📞",
+      "🧾"
+    ],
+    "sentence": "I'd like to make a complaint about an order that never arrived.",
+    "vi": "Tôi muốn khiếu nại về một đơn hàng tôi chưa từng nhận được."
+  },
+  "option": {
+    "sense": "lựa chọn",
+    "level": "B2",
+    "scene": "Đổi vé tàu",
+    "icons": [
+      "🎫",
+      "🔀"
+    ],
+    "sentence": "Taking the later train is still an option if the meeting runs over.",
+    "vi": "Nếu cuộc họp kéo dài thì mình vẫn có thể đi chuyến tàu muộn hơn."
+  },
+  "estimate": {
+    "sense": "sự ước tính",
+    "level": "C1",
+    "scene": "Sửa đồ gia dụng",
+    "icons": [
+      "🔧",
+      "🧾"
+    ],
+    "sentence": "Before you go ahead, could you give me an estimate that separates parts from labour?",
+    "vi": "Trước khi tiến hành, anh cho tôi xin bản dự toán tách riêng tiền linh kiện và tiền công được không?"
+  },
+  "consent": {
+    "sense": "sự đồng ý",
+    "level": "C1",
+    "scene": "Chia sẻ ảnh",
+    "icons": [
+      "📷",
+      "🔒"
+    ],
+    "sentence": "I gave my consent to share the photo with the group, on the understanding that it would go no further.",
+    "vi": "Tôi đồng ý cho chia sẻ bức ảnh trong nhóm với điều kiện là ảnh chỉ lưu hành trong phạm vi đó."
+  },
+  "compromise": {
+    "sense": "thỏa hiệp",
+    "level": "C1",
+    "scene": "Dùng chung phòng",
+    "icons": [
+      "🏠",
+      "🤝"
+    ],
+    "sentence": "As a compromise, how about keeping the living room quiet until everyone's finished studying?",
+    "vi": "Hay là mình dung hòa thế này nhé, cả nhà giữ yên tĩnh ở phòng khách đến khi mọi người học xong?"
+  },
+  "clarify": {
+    "sense": "làm rõ",
+    "level": "C1",
+    "scene": "Nhận lịch làm việc",
+    "icons": [
+      "📆",
+      "💬"
+    ],
+    "sentence": "Could you clarify whether the new hours apply every week or just while we're short of staff?",
+    "vi": "Bạn nói rõ giúp tôi khung giờ mới áp dụng hằng tuần hay chỉ trong thời gian mình thiếu người được không?"
+  },
+  "priority": {
+    "sense": "ưu tiên",
+    "level": "C1",
+    "scene": "Xử lý việc nhà",
+    "icons": [
+      "🛋️",
+      "⚡"
+    ],
+    "sentence": "Much as I'd like a new sofa, fixing the wiring has to take priority.",
+    "vi": "Dù rất muốn có ghế sofa mới, tôi vẫn phải ưu tiên sửa đường điện."
+  },
+  "assurance": {
+    "sense": "sự đoan chắc",
+    "level": "C1",
+    "scene": "Gửi đồ đi sửa",
+    "icons": [
+      "📱",
+      "🔐"
+    ],
+    "sentence": "Before I hand over my phone, I'd like some assurance that my photos will be kept private.",
+    "vi": "Trước khi giao điện thoại, tôi muốn được bảo đảm rằng ảnh cá nhân của mình sẽ được giữ kín."
+  },
+  "expectation": {
+    "sense": "sự kỳ vọng",
+    "level": "C1",
+    "scene": "Nhờ bạn giúp",
+    "icons": [
+      "🧑‍🤝‍🧑",
+      "📦"
+    ],
+    "sentence": "I offered to help with the move with no expectation that you'd return the favour.",
+    "vi": "Mình đề nghị giúp bạn chuyển nhà mà chẳng mong bạn phải giúp lại."
+  },
+  "condition": {
+    "sense": "tình trạng",
+    "level": "C1",
+    "scene": "Mua đồ cũ",
+    "icons": [
+      "🚲",
+      "📷"
+    ],
+    "sentence": "Given the condition of the bike, I'd like to see it in person before making an offer.",
+    "vi": "Xét tình trạng của chiếc xe đạp, tôi muốn đến xem tận nơi rồi mới trả giá."
+  },
+  "policy": {
+    "sense": "chính sách",
+    "level": "C1",
+    "scene": "Đổi trả ở cửa hàng",
+    "icons": [
+      "🛍️",
+      "📃"
+    ],
+    "sentence": "Had the returns policy been clearer, I would have kept the packaging.",
+    "vi": "Giá mà chính sách đổi trả rõ ràng hơn thì tôi đã giữ lại bao bì."
+  },
+  "flexibility": {
+    "sense": "sự linh hoạt",
+    "level": "C1",
+    "scene": "Đổi giờ nhận hàng",
+    "icons": [
+      "🚚",
+      "🕓"
+    ],
+    "sentence": "I appreciate your flexibility, especially since I asked to change the delivery time at such short notice.",
+    "vi": "Tôi rất cảm kích vì bạn đã linh động, nhất là khi tôi báo đổi giờ giao hàng quá sát giờ."
+  },
+  "disruption": {
+    "sense": "sự gián đoạn",
+    "level": "C1",
+    "scene": "Thông báo sửa nhà",
+    "icons": [
+      "🏗️",
+      "🏘️"
+    ],
+    "sentence": "We'll keep the disruption to a minimum by doing the noisiest work while most neighbours are out.",
+    "vi": "Chúng tôi sẽ hạn chế tối đa việc gây xáo trộn bằng cách làm những việc ồn nhất lúc phần lớn hàng xóm đi vắng."
+  },
+  "discretion": {
+    "sense": "sự tùy nghi",
+    "level": "C1",
+    "scene": "Giải quyết yêu cầu",
+    "icons": [
+      "🧾",
+      "🤝"
+    ],
+    "sentence": "The manager used her discretion and accepted the return even though I'd lost the receipt.",
+    "vi": "Quản lý đã linh động quyết định nhận lại món hàng dù tôi làm mất hóa đơn."
+  },
+  "gesture": {
+    "sense": "cử chỉ",
+    "level": "C2",
+    "scene": "Sau một lần trễ hẹn",
+    "icons": [
+      "🌷",
+      "🕒"
+    ],
+    "sentence": "I took the flowers as a gesture of goodwill, though I'd have appreciated a little more notice just as much.",
+    "vi": "Tôi hiểu bó hoa là một cử chỉ thiện chí, dù chỉ cần được báo sớm hơn một chút thì tôi cũng trân trọng như vậy."
+  },
+  "courtesy": {
+    "sense": "sự lịch sự",
+    "level": "C2",
+    "scene": "Góp ý với hàng xóm",
+    "icons": [
+      "🏘️",
+      "💬"
+    ],
+    "sentence": "A quick heads-up would have been a courtesy, even if the decision itself wasn't ours to make.",
+    "vi": "Dù quyết định đó chẳng thuộc về chúng tôi, báo trước một tiếng vẫn là phép lịch sự."
+  },
+  "precedent": {
+    "sense": "tiền lệ",
+    "level": "C2",
+    "scene": "Đổi ca trong nhóm",
+    "icons": [
+      "📅",
+      "👥"
+    ],
+    "sentence": "I'm happy to cover this once, provided it doesn't set a precedent for every last-minute shift change.",
+    "vi": "Lần này mình sẵn lòng làm thay, miễn là việc đó không thành tiền lệ cho mọi lần đổi ca vào phút chót."
+  },
+  "exception": {
+    "sense": "ngoại lệ",
+    "level": "C2",
+    "scene": "Xin đổi lịch",
+    "icons": [
+      "🗓️",
+      "🤝"
+    ],
+    "sentence": "I can make an exception this time, but I'd hate for anyone to mistake it for a standing arrangement.",
+    "vi": "Lần này tôi có thể châm chước, nhưng tôi e có người sẽ hiểu nhầm rằng lần nào cũng mặc nhiên được như vậy."
+  },
+  "reservation": {
+    "sense": "đặt chỗ",
+    "level": "C2",
+    "scene": "Xác nhận bàn ăn",
+    "icons": [
+      "🍽️",
+      "📞"
+    ],
+    "sentence": "Had I realised you were holding the table as a favour, I wouldn't have treated the reservation as guaranteed.",
+    "vi": "Giá mà tôi biết bạn chỉ giữ bàn để giúp riêng tôi thì tôi đã chẳng đinh ninh là mình chắc chắn có chỗ."
+  },
+  "concession": {
+    "sense": "sự nhượng bộ",
+    "level": "C2",
+    "scene": "Thương lượng với bạn cùng nhà",
+    "icons": [
+      "🏠",
+      "🤝"
+    ],
+    "sentence": "What sounded like a small concession on noise would, in practice, have left us nowhere quiet to work.",
+    "vi": "Điều tưởng chỉ là một nhượng bộ nhỏ về tiếng ồn hóa ra lại khiến chúng tôi chẳng còn chỗ nào yên tĩnh để làm việc."
+  },
+  "distinction": {
+    "sense": "sự khác biệt",
+    "level": "C2",
+    "scene": "Chia việc nhà",
+    "icons": [
+      "🧺",
+      "💬"
+    ],
+    "sentence": "There's a distinction worth making between lending a hand and quietly taking over someone else's share of the chores.",
+    "vi": "Cần phân biệt giữa việc phụ một tay và việc lẳng lặng làm thay cả phần việc nhà của người khác."
+  },
+  "intention": {
+    "sense": "ý định",
+    "level": "C2",
+    "scene": "Làm lành với bạn",
+    "icons": [
+      "💌",
+      "🤝"
+    ],
+    "sentence": "My intention was to spare you a wasted trip, though I can see how my message came across as dismissive.",
+    "vi": "Mình vốn chỉ muốn bạn khỏi mất công đi một chuyến, nhưng mình hiểu vì sao tin nhắn đó lại khiến bạn thấy mình có vẻ gạt bạn đi."
+  },
+  "guarantee": {
+    "sense": "sự bảo đảm",
+    "level": "C2",
+    "scene": "Hẹn giao đồ",
+    "icons": [
+      "📦",
+      "⏰"
+    ],
+    "sentence": "I took your estimate as a rough guide, so it surprised me to hear it repeated as if it were a guarantee.",
+    "vi": "Tôi hiểu thời gian bạn ước tính chỉ là để tham khảo, nên khá bất ngờ khi nghe người ta nhắc lại cứ như đó là lời bảo đảm."
+  },
+  "terms": {
+    "sense": "điều khoản",
+    "level": "C2",
+    "scene": "Đổi gói dịch vụ",
+    "icons": [
+      "📱",
+      "📃"
+    ],
+    "sentence": "Buried in the terms was a clause that made switching plans rather less straightforward than the advert implied.",
+    "vi": "Trong phần điều khoản có một quy định ít ai để ý, khiến việc đổi gói rắc rối hơn nhiều so với vẻ đơn giản mà quảng cáo gợi ra."
+  },
+  "favour": {
+    "sense": "ân huệ",
+    "level": "C2",
+    "scene": "Giúp bạn chuyển nhà",
+    "icons": [
+      "📦",
+      "🤲"
+    ],
+    "sentence": "I'd rather you thought of it as a favour freely offered than as a debt to be settled the next time I move.",
+    "vi": "Mình muốn bạn xem đó là việc mình tự nguyện giúp, đừng coi nó là món nợ phải trả lần tới khi mình chuyển nhà."
+  },
+  "obligation": {
+    "sense": "nghĩa vụ",
+    "level": "C2",
+    "scene": "Góp quỹ chung",
+    "icons": [
+      "👛",
+      "👥"
+    ],
+    "sentence": "I'd hate for what began as a voluntary collection to harden into an unspoken obligation for everyone in the building.",
+    "vi": "Tôi e rằng việc góp quỹ vốn tự nguyện sẽ dần trở thành nghĩa vụ ngầm đối với mọi người trong tòa nhà."
+  }
+}

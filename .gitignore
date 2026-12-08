@@ -7,3 +7,6 @@ dist/
 .env.*
 !.env.example
 .wordcraft-backup*/
+*.bak
+*.apk
+*.ipa

@@ -1,0 +1,80 @@
+{
+  "w:goal": {
+    "definition": "A point scored by getting the ball into the other team’s goal."
+  },
+  "w:turn": {
+    "definition": "An opportunity to do something when people act one after another."
+  },
+  "w:birth": {
+    "vi": "sự ra đời"
+  },
+  "w:kill": {
+    "vi": "giết"
+  },
+  "w:luck": {
+    "vi": "may mắn"
+  },
+  "w:sense": {
+    "vi": "giác quan"
+  },
+  "w:bend": {
+    "vi": "uốn cong"
+  },
+  "w:border": {
+    "vi": "biên giới"
+  },
+  "w:editor": {
+    "vi": "biên tập viên"
+  },
+  "w:pin": {
+    "vi": "ghim băng"
+  },
+  "w:set": {
+    "definition": "A group of objects that belong together or are used together."
+  },
+  "w:sight": {
+    "vi": "thị lực"
+  },
+  "w:tin": {
+    "vi": "thiếc"
+  },
+  "w:clinic": {
+    "vi": "phòng khám"
+  },
+  "w:deposit": {
+    "vi": "tiền gửi"
+  },
+  "w:initiative": {
+    "vi": "quyền chủ động"
+  },
+  "w:limitation": {
+    "vi": "sự giới hạn"
+  },
+  "w:reach": {
+    "definition": "The distance you can stretch your hand or arm to touch something."
+  },
+  "w:tendency": {
+    "vi": "xu hướng"
+  },
+  "w:bow": {
+    "pos": "verb"
+  },
+  "w:crush": {
+    "vi": "nghiền nát"
+  },
+  "w:pop": {
+    "vi": "nổ bụp"
+  },
+  "w:steer": {
+    "vi": "điều khiển hướng đi"
+  },
+  "w:tolerate": {
+    "vi": "chịu đựng"
+  },
+  "w:trailer": {
+    "vi": "rơ-moóc"
+  },
+  "w:turnout": {
+    "vi": "số người đi bỏ phiếu"
+  }
+}

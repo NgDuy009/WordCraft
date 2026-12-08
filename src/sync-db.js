@@ -3,6 +3,7 @@ import {database,dayKey,snapshot as baseSnapshot} from './db';
 import {advance,batches} from './sync-core.cjs';
 import * as cloud from './cloud';
 import {normalizeProfilePatch,profileView} from './profile-core.cjs';
+import {validCompletion} from './trail.cjs';
 let initialized;
 let writeTail=Promise.resolve();
 function transaction(d,fn){const next=writeTail.then(()=>d.withExclusiveTransactionAsync(fn));writeTail=next.catch(()=>{});return next;}
@@ -41,9 +42,10 @@ export async function linkAccount(session,password){const d=await db();let local
 export async function linkedUser(uid){const d=await db();const r=await d.getFirstAsync('SELECT local_id FROM cloud_links WHERE cloud_id=?',uid);return r?user(r.local_id):null;}
 export async function user(id){const d=await db();await writeTail;const u=safe(await d.getFirstAsync('SELECT * FROM users WHERE id=?',id));if(!u)return null;
  const latest=field=>d.getFirstAsync(`SELECT payload FROM cloud_events WHERE user_id=? AND kind='profile' AND json_type(payload,?) IS NOT NULL ORDER BY (seq IS NULL) DESC,seq DESC,local_order DESC LIMIT 1`,id,'$.'+field);
- return profileView(u,await latest('name'),await latest('avatar'));}
+ const photo=await d.getFirstAsync(`SELECT payload FROM cloud_events WHERE user_id=? AND kind='profile' AND json_extract(payload,'$.avatar.type')='photo' ORDER BY (seq IS NULL) DESC,seq DESC,local_order DESC LIMIT 1`,id);
+ return profileView(u,await latest('name'),await latest('avatar'),await latest('mascot'),photo);}
 
-export async function snapshot(id,catalog){const d=await db();await writeTail;const v=await baseSnapshot(id,catalog);const lesson=await d.getFirstAsync('SELECT payload FROM cloud_lessons WHERE user_id=?',id);return {...v,lesson:lesson?JSON.parse(lesson.payload):null};}
+export async function snapshot(id,catalog){const d=await db();await writeTail;const v=await baseSnapshot(id,catalog);const lesson=await d.getFirstAsync('SELECT payload FROM cloud_lessons WHERE user_id=?',id);const completed=await d.getAllAsync("SELECT payload FROM cloud_events WHERE user_id=? AND kind='lesson' AND json_extract(payload,'$.finished')=1 AND json_extract(payload,'$.mode') LIKE 'trail:v1:%'",id);const trailCompleted=[...new Set(completed.map(x=>JSON.parse(x.payload)).filter(p=>validCompletion(p)).map(p=>p.mode))];return {...v,lesson:lesson?JSON.parse(lesson.payload):null,trailCompleted};}
 async function mutate(id,k,p,event_id){const d=await db();let v;await transaction(d,async tx=>{v=await append(tx,id,k,p,event_id);});return v;}
 export async function review(id,word,rating,mode,correct,details,op){const d=await db();const at=Date.now();const event_id=op||newId();let v;await transaction(d,async tx=>{const existing=await tx.getFirstAsync('SELECT payload FROM cloud_events WHERE user_id=? AND event_id=?',id,event_id);if(existing){const p=JSON.parse(existing.payload);if(p.word!==word)throw Error('Bài học đã thay đổi. Vui lòng mở lại.');v=await tx.getFirstAsync('SELECT * FROM progress WHERE user_id=? AND word_id=?',id,word);return;}if(!await owns(tx,id,word))throw Error('Từ này không còn khả dụng.');v=await append(tx,id,'review',{word,rating,mode,correct,at,day:dayKey(at),details},event_id);});return {id:event_id,...v};}
 export const detail=(id,review,details)=>mutate(id,'detail',{review,details});

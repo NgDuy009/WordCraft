@@ -1,7 +1,8 @@
 import {create} from 'zustand';
 import * as cloud from './cloud';
 import * as api from './sync-db';
-const empty={topics:[],words:[],progress:{},favorites:[],history:[],interests:[],preferredLevel:'A1',skills:[],lesson:null};
+import {validCompletion} from './trail.cjs';
+const empty={topics:[],words:[],progress:{},favorites:[],history:[],interests:[],preferredLevel:'A1',skills:[],lesson:null,trailCompleted:[]};
 let timer=null, running=null, generation=0, passwordBusy=false;
 const clearTimer=()=>{if(timer){clearTimeout(timer);timer=null;}};
 const soon=(get)=>{clearTimer();timer=setTimeout(()=>{timer=null;get().syncNow();},1200);};
@@ -26,5 +27,5 @@ export const useStore=create((set,get)=>({...empty,user:null,uid:null,ready:fals
  saveWord:async(...args)=>{await api.saveWord(get().user.id,...args);await get().changed(true);},
  removeWord:async id=>{await api.removeWord(get().user.id,id);await get().changed(true);},
  removeTopic:async id=>{await api.removeTopic(get().user.id,id);await get().changed(true);},
- saveLesson:async p=>{const id=get().user?.id;if(!id)throw Error('Vui lòng đăng nhập.');const saved=await api.lesson(id,p);if(get().user?.id===id){set({lesson:saved,syncState:'waiting',pendingCount:await api.pending(id)});soon(get);}}
+ saveLesson:async p=>{const id=get().user?.id;if(!id)throw Error('Vui lòng đăng nhập.');const saved=await api.lesson(id,p);const pendingCount=await api.pending(id);if(get().user?.id===id){set({lesson:saved,trailCompleted:validCompletion(p)?[...new Set([...get().trailCompleted,p.mode])]:get().trailCompleted,syncState:'waiting',pendingCount});soon(get);}}
 }));

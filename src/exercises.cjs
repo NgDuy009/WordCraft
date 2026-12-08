@@ -1,3 +1,4 @@
+const {studyVisualFor,synonymFor}=require('./academy.cjs');
 const {content,overlap,optionsFor,shuffle}=require('./study-content.cjs');
 const norm=s=>String(s||'').normalize('NFC').trim().toLowerCase().replace(/[’‘]/g,"'").replace(/\s+/g,' ');
 // Authored, bilingual examples. Use only when the dictionary sense agrees.
@@ -62,12 +63,24 @@ const cases={
  articulate:['diễn đạt','What skill should a speaker develop?','She can articulate her ideas clearly.','Cô ấy có thể diễn đạt ý tưởng một cách rõ ràng.'],
  evidence:['bằng chứng','What supports your argument?','We need more evidence.','Chúng ta cần thêm bằng chứng.']
 };
-function context(w){const c=cases[norm(w.word)];if(!c||!overlap(c[0],w.vi))return null;const esc=w.word.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');const blank=c[2].replace(new RegExp('\\b'+esc+'\\b','i'),'_____');if(blank===c[2])return null;const tokens=c[2].replace(/[.!?]$/,'').split(' ');return {question:c[1],sentence:c[2],vi:c[3],blank,tokens};}
+Object.assign(cases,require('../data/extra-contexts.json'));
+function context(w){const key=norm(w.word);const c=Object.hasOwn(cases,key)?cases[key]:null;if(!c||!overlap(c[0],w.vi))return null;const esc=w.word.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');const blank=c[2].replace(new RegExp('\\b'+esc+'\\b','i'),'_____');if(blank===c[2])return null;const tokens=c[2].replace(/[.!?]$/,'').split(' ');return {question:c[1],sentence:c[2],vi:c[3],blank,tokens};}
+const daily = require('../data/daily-sentences.json');
+const isTranslation = kind => kind === 'translate_en' || kind === 'translate_vi';
+
+function translationFor(word) {
+  const key = norm(word.word);
+  const entry = Object.hasOwn(daily, key) && daily[key];
+  if (entry && norm(word.vi) === norm(entry.sense)) return entry;
+  const original = context(word);
+  return original ? {...original, level: word.level} : null;
+}
+
 const anchors=[['apple','quả táo'],['bus','xe buýt'],['doctor','bác sĩ'],['football','bóng đá'],['camera','máy ảnh'],['dog','chó'],['dinner','bữa tối'],['teacher','giáo viên'],['train','tàu hỏa'],['water','nước']];
 function truthPair(w,pool,random=Math.random){const allowed=anchors.map(([en,vi])=>pool.find(x=>norm(x.word)===en&&norm(x.vi)===vi)).filter(x=>x&&x.id!==w.id&&x.topic!==w.topic&&!overlap(x.vi,w.vi)&&!norm(w.definition).includes(norm(x.word)));const wrong=allowed[Math.floor(random()*allowed.length)];const isTrue=!wrong||random()<.5;return {meaning:isTrue?w.vi:wrong.vi,isTrue};}
-function eligible(w,mode){const c=context(w);if(mode==='login'||mode==='truth')return ['truth'];if(mode==='flash')return ['meaning'];if(mode==='dialogue')return c?['dialogue']:['meaning','typing'];return ['meaning','reverse','listen','truth','typing',...(c?['dialogue','arrange']:[])];}
-function chooseKinds(items,mode,random=Math.random){let prev='';const used=new Set();return items.map(w=>{let types=eligible(w,mode);if(['mixed','quiz'].includes(mode)&&context(w)){const extra=types.filter(x=>['dialogue','arrange'].includes(x)&&!used.has(x));if(extra.length)types=extra;}const fresh=types.filter(x=>!used.has(x)&&x!==prev);const filtered=types.filter(x=>x!==prev);const candidates=fresh.length?fresh:filtered.length?filtered:types;prev=candidates[Math.floor(random()*candidates.length)];used.add(prev);return prev;});}
+function eligible(w,mode){if(isTranslation(mode))return translationFor(w)?[mode]:['typing'];const c=context(w);if(mode==='login'||mode==='truth')return ['truth'];if(mode==='flash')return ['meaning'];if(mode==='dialogue')return c?['dialogue']:['meaning','typing'];if(['listen_arrange','reading','dictation','translate_vi'].includes(mode))return c?[mode]:['typing'];if(mode==='visual')return studyVisualFor(w)?['visual']:['meaning'];if(mode==='synonym')return synonymFor(w)?['synonym']:['meaning'];return ['meaning','reverse','listen','truth','typing',...(c?['dialogue','arrange','listen_arrange','reading','dictation','translate_vi']:[]),...(studyVisualFor(w)?['visual']:[]),...(synonymFor(w)?['synonym']:[])];}
+function chooseKinds(items,mode,random=Math.random){let prev='';const used=new Set();return items.map(w=>{let types=eligible(w,mode);if(['mixed','quiz'].includes(mode)&&context(w)){const extra=types.filter(x=>['dialogue','arrange','listen_arrange','reading','dictation','translate_vi'].includes(x)&&!used.has(x));if(extra.length)types=extra;}const fresh=types.filter(x=>!used.has(x)&&x!==prev);const filtered=types.filter(x=>x!==prev);const candidates=fresh.length?fresh:filtered.length?filtered:types;prev=candidates[Math.floor(random()*candidates.length)];used.add(prev);return prev;});}
 // A hint reveals only a prefix, never the full example sentence.
 function arrangeHint(tokens){const first=String(tokens[0]||'');const n=tokens.length;if(n>=4)return `Bắt đầu bằng “${first}”. Câu gồm ${n} từ.`;return `Chữ đầu của từ mở đầu: “${Array.from(first)[0]||'–'}”. Câu gồm ${n} từ.`;}
 function arrangeTiles(tokens,random=Math.random){const out=shuffle(tokens,random);if(out.join(' ')===tokens.join(' ')){const i=out.findIndex(t=>t!==out[0]);if(i>0)[out[0],out[i]]=[out[i],out[0]];}return out;}
-module.exports={norm,context,truthPair,eligible,chooseKinds,cases,arrangeHint,arrangeTiles};
+module.exports={isTranslation,translationFor,norm,context,truthPair,eligible,chooseKinds,cases,arrangeHint,arrangeTiles};

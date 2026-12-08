@@ -1,3 +1,26 @@
+<div align="center">
+  <img src="assets/icon.png" alt="WordCraft" width="112" />
+
+  <h1>WordCraft</h1>
+  <p><strong>Học tiếng Anh từng bước · Ghi nhớ lâu hơn · Tự tin mỗi ngày</strong></p>
+  <p>Ứng dụng học từ vựng bằng Flashcard, hình ảnh, bài tập song ngữ và thuật toán lặp lại ngắt quãng (SRS).</p>
+
+  <p>
+    <img alt="Version 1.3.0" src="https://img.shields.io/badge/Version-1.3.0-6750D9?style=flat-square" />
+    <img alt="Android APK" src="https://img.shields.io/badge/Android-APK-3DDC84?style=flat-square&logo=android&logoColor=white" />
+    <img alt="Expo SDK 58" src="https://img.shields.io/badge/Expo-SDK%2058-000020?style=flat-square&logo=expo" />
+    <img alt="React Native" src="https://img.shields.io/badge/React%20Native-0.88.1-61DAFB?style=flat-square&logo=react&logoColor=black" />
+    <img alt="Supabase" src="https://img.shields.io/badge/Database-SQLite%20%2B%20PostgreSQL-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
+  </p>
+
+  <a href="https://expo.dev/accounts/duytn2107/projects/wordcraft-vocabulary/builds/185015c8-0258-48f8-82e5-728a840eda40"><img alt="Tải WordCraft cho Android" src="https://img.shields.io/badge/TẢI%20WORDCRAFT-ANDROID%20APK-6750D9?style=for-the-badge&logo=android&logoColor=white" /></a>
+
+  <p><a href="#tai-android">Tải ứng dụng</a> · <a href="#gioi-thieu">Giới thiệu</a> · <a href="#chuc-nang">Chức năng</a> · <a href="#cong-nghe">Công nghệ</a> · <a href="#chay-source">Chạy mã nguồn</a> · <a href="#kiem-thu">Kiểm thử</a></p>
+</div>
+
+---
+
+<a id="tai-android"></a>
 
 ## 1. Tải và trải nghiệm ứng dụng Android
 
